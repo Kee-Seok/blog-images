@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="sans-serif">
+<rect width="800" height="560" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#202124">쥐가 있던 곳</text>
+<rect x="40" y="85" width="350" height="190" rx="16" fill="#e8f5e9"/>
+<text x="215" y="135" text-anchor="middle" font-size="23" font-weight="700" fill="#1e7e34">물어 들어옴</text>
+<text x="215" y="180" text-anchor="middle" font-size="19" fill="#202124">먹을 걸 물고 집으로</text>
+<text x="215" y="210" text-anchor="middle" font-size="19" fill="#202124">재물이 드는 쪽</text>
+<rect x="410" y="85" width="350" height="190" rx="16" fill="#e8f0fe"/>
+<text x="585" y="135" text-anchor="middle" font-size="23" font-weight="700" fill="#1a56db">밖으로 나감</text>
+<text x="585" y="180" text-anchor="middle" font-size="19" fill="#202124">집 밖으로 빠짐</text>
+<text x="585" y="210" text-anchor="middle" font-size="19" fill="#202124">손해가 비켜 감</text>
+<rect x="40" y="295" width="350" height="190" rx="16" fill="#fff8e1"/>
+<text x="215" y="345" text-anchor="middle" font-size="23" font-weight="700" fill="#b06000">부엌·쌀독</text>
+<text x="215" y="390" text-anchor="middle" font-size="19" fill="#202124">곡식을 갉아먹음</text>
+<text x="215" y="420" text-anchor="middle" font-size="19" fill="#202124">살림이 새는 쪽</text>
+<rect x="410" y="295" width="350" height="190" rx="16" fill="#fce8e6"/>
+<text x="585" y="345" text-anchor="middle" font-size="23" font-weight="700" fill="#c5221f">내 몸 위</text>
+<text x="585" y="390" text-anchor="middle" font-size="19" fill="#202124">다리·어깨를 탐</text>
+<text x="585" y="420" text-anchor="middle" font-size="19" fill="#202124">떼기 힘든 일</text>
+<text x="400" y="520" text-anchor="middle" font-size="16" fill="#5f6368">전통 해몽 풀이 · 오늘의 꿈 해몽</text></svg>
