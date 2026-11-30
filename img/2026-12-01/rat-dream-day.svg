@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="sans-serif">
+<rect width="800" height="560" fill="#ffffff"/>
+<text x="400" y="50" text-anchor="middle" font-size="28" font-weight="700" fill="#202124">쥐꿈 꾼 날 해 볼 일</text>
+<rect x="40" y="85" width="350" height="190" rx="16" fill="#e8f5e9"/>
+<text x="215" y="135" text-anchor="middle" font-size="23" font-weight="700" fill="#1e7e34">잡은 꿈이라면</text>
+<text x="215" y="180" text-anchor="middle" font-size="19" fill="#202124">미뤄 둔 일 하나</text>
+<text x="215" y="210" text-anchor="middle" font-size="19" fill="#202124">오늘 끝내 보기</text>
+<rect x="410" y="85" width="350" height="190" rx="16" fill="#e8f0fe"/>
+<text x="585" y="135" text-anchor="middle" font-size="23" font-weight="700" fill="#1a56db">갉아먹은 꿈이라면</text>
+<text x="585" y="180" text-anchor="middle" font-size="19" fill="#202124">카드 명세서·자동이체</text>
+<text x="585" y="210" text-anchor="middle" font-size="19" fill="#202124">한 번 훑어보기</text>
+<rect x="40" y="295" width="350" height="190" rx="16" fill="#fff8e1"/>
+<text x="215" y="345" text-anchor="middle" font-size="23" font-weight="700" fill="#b06000">물린 꿈이라면</text>
+<text x="215" y="390" text-anchor="middle" font-size="19" fill="#202124">돈 빌려주기·보증</text>
+<text x="215" y="420" text-anchor="middle" font-size="19" fill="#202124">하루 미뤄 보기</text>
+<rect x="410" y="295" width="350" height="190" rx="16" fill="#fce8e6"/>
+<text x="585" y="345" text-anchor="middle" font-size="23" font-weight="700" fill="#c5221f">태몽 같다면</text>
+<text x="585" y="390" text-anchor="middle" font-size="19" fill="#202124">꿈 날짜 적어 두기</text>
+<text x="585" y="420" text-anchor="middle" font-size="19" fill="#202124">성별은 꿈으로 몰라요</text>
+<text x="400" y="520" text-anchor="middle" font-size="16" fill="#5f6368">전통 해몽 풀이 · 오늘의 꿈 해몽</text></svg>
