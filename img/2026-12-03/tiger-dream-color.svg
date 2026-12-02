@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="sans-serif">
+<rect width="800" height="400" fill="#ffffff"/>
+<text x="400" y="46" text-anchor="middle" font-size="27" font-weight="700" fill="#202124">호랑이 색과 크기로 보는 풀이</text>
+<rect x="40" y="80" width="345" height="130" rx="16" fill="#f1f3f4"/><text x="212" y="130" text-anchor="middle" font-size="23" font-weight="700" fill="#202124">흰 호랑이(백호)</text><text x="212" y="170" text-anchor="middle" font-size="19" fill="#202124">귀한 도움·명예</text>
+<rect x="415" y="80" width="345" height="130" rx="16" fill="#3c4043"/><text x="587" y="130" text-anchor="middle" font-size="23" font-weight="700" fill="#ffffff">검은 호랑이</text><text x="587" y="170" text-anchor="middle" font-size="19" fill="#ffffff">숨은 힘·조용한 경쟁</text>
+<rect x="40" y="226" width="345" height="130" rx="16" fill="#fff3e0"/><text x="212" y="276" text-anchor="middle" font-size="23" font-weight="700" fill="#b06000">큰 호랑이</text><text x="212" y="316" text-anchor="middle" font-size="19" fill="#202124">일의 크기·권한이 커짐</text>
+<rect x="415" y="226" width="345" height="130" rx="16" fill="#e8f5e9"/><text x="587" y="276" text-anchor="middle" font-size="23" font-weight="700" fill="#1e7e34">새끼·아기 호랑이</text><text x="587" y="316" text-anchor="middle" font-size="19" fill="#202124">태몽·작게 시작한 일</text>
+</svg>
