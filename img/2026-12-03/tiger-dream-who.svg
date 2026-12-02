@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif">
+<rect width="800" height="420" fill="#ffffff"/>
+<text x="400" y="46" text-anchor="middle" font-size="27" font-weight="700" fill="#202124">호랑이가 나에게 무엇을 했나요</text>
+<rect x="40" y="76" width="720" height="62" rx="14" fill="#e8f0fe"/><text x="70" y="116" font-size="21" font-weight="700" fill="#1a56db">가만히 봄</text><text x="250" y="116" font-size="20" fill="#202124">든든한 사람·힘이 곁에 오는 쪽</text>
+<rect x="40" y="150" width="720" height="62" rx="14" fill="#e8f5e9"/><text x="70" y="190" font-size="21" font-weight="700" fill="#1e7e34">품에 안김·업음</text><text x="250" y="190" font-size="20" fill="#202124">태몽·큰 기회를 얻는 쪽</text>
+<rect x="40" y="224" width="720" height="62" rx="14" fill="#fff8e1"/><text x="70" y="264" font-size="21" font-weight="700" fill="#b06000">쫓아옴·물음</text><text x="250" y="264" font-size="20" fill="#202124">압박이 크다는 신호, 결과는 갈림</text>
+<rect x="40" y="298" width="720" height="62" rx="14" fill="#fce8e6"/><text x="70" y="338" font-size="21" font-weight="700" fill="#c5221f">내가 잡음·이김</text><text x="250" y="338" font-size="20" fill="#202124">어려운 일을 넘어서는 쪽</text>
+<text x="400" y="395" text-anchor="middle" font-size="17" fill="#5f6368">호랑이가 한 행동보다 마지막 장면을 기준으로 읽어요</text>
+</svg>
