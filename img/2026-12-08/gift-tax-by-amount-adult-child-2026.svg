@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='620' viewBox='0 0 1000 620'>
+<rect width='1000' height='620' fill='#ffffff'/>
+<text x='40' y='55' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='30' font-weight='700' fill='#202124'>성년 자녀가 부모에게 받을 때 증여세(기한 안 신고)</text>
+<text x='40' y='92' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='20' fill='#5f6368'>10년 동안 받은 것 없음 · 공제 5천만원 · 신고세액공제 3% 반영</text>
+<g font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='22' fill='#202124'>
+<text x='40' y='160'>1억원</text><rect x='170' y='138' width='4' height='32' fill='#1a73e8'/><text x='190' y='162'>485만원 (실제 부담 4.9%)</text>
+<text x='40' y='240'>2억원</text><rect x='170' y='218' width='19' height='32' fill='#1a73e8'/><text x='205' y='242'>1,940만원 (9.7%)</text>
+<text x='40' y='320'>3억원</text><rect x='170' y='298' width='39' height='32' fill='#1a73e8'/><text x='225' y='322'>3,880만원 (12.9%)</text>
+<text x='40' y='400'>5억원</text><rect x='170' y='378' width='78' height='32' fill='#1a73e8'/><text x='264' y='402'>7,760만원 (15.5%)</text>
+<text x='40' y='480'>10억원</text><rect x='170' y='458' width='218' height='32' fill='#1a73e8'/><text x='404' y='482'>2억1,825만원 (21.8%)</text>
+<text x='40' y='560'>20억원</text><rect x='170' y='538' width='601' height='32' fill='#e8710a'/><text x='787' y='562'>6억140만원 (30.1%)</text>
+</g>
+</svg>
