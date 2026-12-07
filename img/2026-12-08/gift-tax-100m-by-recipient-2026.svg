@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='600' viewBox='0 0 1000 600'>
+<rect width='1000' height='600' fill='#ffffff'/>
+<text x='40' y='55' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='30' font-weight='700' fill='#202124'>같은 1억원, 누가 받느냐에 따라 증여세가 달라요</text>
+<text x='40' y='92' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='20' fill='#5f6368'>10년 동안 받은 것 없음 · 기한 안 신고(3% 공제) · 2026년 12월 기준</text>
+<g font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='24' fill='#202124'>
+<text x='40' y='165'>배우자</text><text x='300' y='165' font-weight='700'>0원</text><text x='470' y='165' fill='#5f6368' font-size='20'>공제 6억원</text>
+<text x='40' y='245'>성년 자녀</text><rect x='300' y='222' width='97' height='30' fill='#1a73e8'/><text x='410' y='245' font-weight='700'>485만원</text><text x='560' y='245' fill='#5f6368' font-size='20'>공제 5천만원</text>
+<text x='40' y='325'>성년 손주</text><rect x='300' y='302' width='126' height='30' fill='#1a73e8'/><text x='440' y='325' font-weight='700'>630만5천원</text><text x='620' y='325' fill='#5f6368' font-size='20'>할증 30%</text>
+<text x='40' y='405'>미성년 자녀</text><rect x='300' y='382' width='155' height='30' fill='#1a73e8'/><text x='470' y='405' font-weight='700'>776만원</text><text x='620' y='405' fill='#5f6368' font-size='20'>공제 2천만원</text>
+<text x='40' y='485'>그 밖의 친족</text><rect x='300' y='462' width='175' height='30' fill='#e8710a'/><text x='490' y='485' font-weight='700'>873만원</text><text x='640' y='485' fill='#5f6368' font-size='20'>공제 1천만원</text>
+</g>
+<text x='40' y='560' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='20' fill='#5f6368'>세율표(10~50%)는 모두 같고, 빼 주는 금액과 할증만 달라요</text>
+</svg>
