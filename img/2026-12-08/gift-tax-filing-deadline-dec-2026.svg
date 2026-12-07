@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='420' viewBox='0 0 1000 420'>
+<rect width='1000' height='420' fill='#ffffff'/>
+<text x='40' y='55' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='30' font-weight='700' fill='#202124'>2026년 12월에 증여받았다면 — 신고·납부 날짜</text>
+<line x1='100' y1='200' x2='900' y2='200' stroke='#dadce0' stroke-width='6'/>
+<circle cx='130' cy='200' r='18' fill='#1a73e8'/><circle cx='500' cy='200' r='18' fill='#e8710a'/><circle cx='860' cy='200' r='18' fill='#34a853'/>
+<g font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' text-anchor='middle' fill='#202124'>
+<text x='130' y='150' font-size='24' font-weight='700'>2026년 12월</text><text x='130' y='250' font-size='20'>돈·집을 받음</text>
+<text x='500' y='150' font-size='24' font-weight='700'>2027년 3월 31일</text><text x='500' y='250' font-size='20'>신고·납부 마감</text><text x='500' y='280' font-size='20'>지키면 3% 공제</text>
+<text x='860' y='150' font-size='24' font-weight='700'>2027년 5월 31일</text><text x='860' y='250' font-size='20'>나눠 낸 나머지</text><text x='860' y='280' font-size='20'>(1천만원 넘을 때)</text>
+</g>
+<text x='40' y='370' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='20' fill='#b06000'>넘기면 무신고 가산세 20% + 하루 0.022% 납부지연 가산세</text>
+</svg>
