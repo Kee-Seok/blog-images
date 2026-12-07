@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='560' viewBox='0 0 1000 560'>
+<rect width='1000' height='560' fill='#ffffff'/>
+<text x='40' y='55' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='30' font-weight='700' fill='#202124'>과세표준 4억5천만원은 이렇게 나눠 매겨요</text>
+<text x='40' y='92' font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='20' fill='#5f6368'>성년 자녀가 5억원을 받고 5천만원을 뺀 금액 · 증여세 세율표(상속세 및 증여세법 제26조)</text>
+<rect x='40' y='140' width='200' height='120' fill='#d2e3fc'/>
+<rect x='240' y='140' width='700' height='120' fill='#a8c7fa'/>
+<g font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' text-anchor='middle' fill='#202124'>
+<text x='140' y='190' font-size='24' font-weight='700'>첫 1억원</text><text x='140' y='228' font-size='22'>× 10%</text>
+<text x='590' y='190' font-size='24' font-weight='700'>1억원 넘는 3억5천만원</text><text x='590' y='228' font-size='22'>× 20%</text>
+<text x='140' y='310' font-size='26' font-weight='700'>1,000만원</text>
+<text x='590' y='310' font-size='26' font-weight='700'>7,000만원</text>
+</g>
+<g font-family='Apple SD Gothic Neo,Noto Sans KR,sans-serif' font-size='24' fill='#202124'>
+<text x='40' y='390'>합계 8,000만원 = 4억5천만원 × 20% − 누진공제 1,000만원</text>
+<text x='40' y='440'>기한 안 신고 3% 공제(240만원) → 낼 세금 7,760만원</text>
+<text x='40' y='500' fill='#b06000' font-weight='700'>✗ 4억5천만원 전부에 20%(9,000만원)가 아니에요</text>
+</g>
+</svg>
