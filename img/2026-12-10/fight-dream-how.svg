@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 610" width="1000" height="610" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="610" fill="#ffffff"/>
+<text x="500.0" y="78" text-anchor="middle" font-size="40" font-weight="700" fill="#202124">어떻게 싸웠나요</text>
+<rect x="40" y="120" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="120" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="160" font-size="30" font-weight="700" fill="#202124">말싸움만 한 꿈</text>
+<text x="80" y="196" font-size="25" fill="#3c4043">쌓인 말을 꺼내면 속이 풀리는 쪽</text>
+<rect x="830" y="144" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="176" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="230" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="230" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="270" font-size="30" font-weight="700" fill="#202124">주먹으로 때리고 맞은 꿈</text>
+<text x="80" y="306" font-size="25" fill="#3c4043">때렸다면 기운이 세고, 맞았다면 지친 때</text>
+<rect x="830" y="254" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="286" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="340" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="340" width="14" height="92" rx="7" fill="#1e8e3e"/>
+<text x="80" y="380" font-size="30" font-weight="700" fill="#202124">피가 난 꿈</text>
+<text x="80" y="416" font-size="25" fill="#3c4043">전통 해몽에서는 재물·기운이 드는 쪽</text>
+<rect x="830" y="364" width="110" height="46" rx="23" fill="#1e8e3e"/>
+<text x="885" y="396" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">좋음</text>
+<rect x="40" y="450" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="450" width="14" height="92" rx="7" fill="#d93025"/>
+<text x="80" y="490" font-size="30" font-weight="700" fill="#202124">칼·막대로 싸운 꿈</text>
+<text x="80" y="526" font-size="25" fill="#3c4043">결단할 일이 있다는 뜻, 겁낼 꿈은 아님</text>
+<rect x="830" y="474" width="110" height="46" rx="23" fill="#d93025"/>
+<text x="885" y="506" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">조심</text>
+</svg>
