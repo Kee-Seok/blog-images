@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="500" fill="#ffffff"/>
+<text x="500.0" y="78" text-anchor="middle" font-size="40" font-weight="700" fill="#202124">깬 뒤 떠올릴 세 가지</text>
+<rect x="40" y="120" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="120" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="160" font-size="30" font-weight="700" fill="#202124">① 누구였나</text>
+<text x="80" y="196" font-size="25" fill="#3c4043">가족·연인·모르는 사람에 따라 풀이 방향이 바뀜</text>
+<rect x="830" y="144" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="176" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="230" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="230" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="270" font-size="30" font-weight="700" fill="#202124">② 누가 이겼나</text>
+<text x="80" y="306" font-size="25" fill="#3c4043">이김·화해는 좋은 쪽, 짐은 쉬어 가라는 쪽</text>
+<rect x="830" y="254" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="286" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="340" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="340" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="380" font-size="30" font-weight="700" fill="#202124">③ 깬 뒤 기분</text>
+<text x="80" y="416" font-size="25" fill="#3c4043">후련했다면 좋은 쪽, 찝찝하면 마음 돌보기</text>
+<rect x="830" y="364" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="396" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+</svg>
