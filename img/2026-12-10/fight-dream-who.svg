@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="720" fill="#ffffff"/>
+<text x="500.0" y="78" text-anchor="middle" font-size="40" font-weight="700" fill="#202124">누구와 싸웠나요</text>
+<rect x="40" y="120" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="120" width="14" height="92" rx="7" fill="#1e8e3e"/>
+<text x="80" y="160" font-size="30" font-weight="700" fill="#202124">가족·부모님과 싸움</text>
+<text x="80" y="196" font-size="25" fill="#3c4043">서운한 마음을 풀고 사이가 가까워지는 쪽</text>
+<rect x="830" y="144" width="110" height="46" rx="23" fill="#1e8e3e"/>
+<text x="885" y="176" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">좋음</text>
+<rect x="40" y="230" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="230" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="270" font-size="30" font-weight="700" fill="#202124">남편·아내·애인과 싸움</text>
+<text x="80" y="306" font-size="25" fill="#3c4043">말 못 한 불만을 꺼낼 때가 됐다는 뜻</text>
+<rect x="830" y="254" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="286" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="340" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="340" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="380" font-size="30" font-weight="700" fill="#202124">친구·동료와 싸움</text>
+<text x="80" y="416" font-size="25" fill="#3c4043">경쟁에서 내 몫을 챙기는 쪽, 오해는 풀기</text>
+<rect x="830" y="364" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="396" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="450" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="450" width="14" height="92" rx="7" fill="#1e8e3e"/>
+<text x="80" y="490" font-size="30" font-weight="700" fill="#202124">모르는 사람과 싸움</text>
+<text x="80" y="526" font-size="25" fill="#3c4043">갑자기 닥친 일과 맞서 이겨 내는 쪽</text>
+<rect x="830" y="474" width="110" height="46" rx="23" fill="#1e8e3e"/>
+<text x="885" y="506" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">좋음</text>
+<rect x="40" y="560" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="560" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="600" font-size="30" font-weight="700" fill="#202124">돌아가신 분과 싸움</text>
+<text x="80" y="636" font-size="25" fill="#3c4043">미안함과 그리움이 꿈에 나온 것</text>
+<rect x="830" y="584" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="616" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+</svg>
