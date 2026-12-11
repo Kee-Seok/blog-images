@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="550" fill="#ffffff"/>
+<text x="500" y="78" text-anchor="middle" font-size="40" font-weight="700" fill="#202124">이혼 과정 중 어디였나요</text>
+<rect x="40" y="120" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="120" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="160" font-size="30" font-weight="700" fill="#202124">이혼 서류에 도장</text>
+<text x="80" y="196" font-size="25" fill="#3c4043">미뤄 둔 결정을 매듭짓는 때</text>
+<rect x="830" y="144" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="176" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="230" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="230" width="14" height="92" rx="7" fill="#f29900"/>
+<text x="80" y="270" font-size="30" font-weight="700" fill="#202124">법원에서 이혼</text>
+<text x="80" y="306" font-size="25" fill="#3c4043">공식적인 약속·계약을 정리</text>
+<rect x="830" y="254" width="110" height="46" rx="23" fill="#f29900"/>
+<text x="885" y="286" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">보통</text>
+<rect x="40" y="340" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="340" width="14" height="92" rx="7" fill="#188038"/>
+<text x="80" y="380" font-size="30" font-weight="700" fill="#202124">짐 빼는 꿈</text>
+<text x="80" y="416" font-size="25" fill="#3c4043">낡은 습관·짐을 덜어 내는 꿈</text>
+<rect x="830" y="364" width="110" height="46" rx="23" fill="#188038"/>
+<text x="885" y="396" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">좋음</text>
+<rect x="40" y="450" width="920" height="92" rx="16" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<rect x="40" y="450" width="14" height="92" rx="7" fill="#188038"/>
+<text x="80" y="490" font-size="30" font-weight="700" fill="#202124">이혼하고 다시 합침</text>
+<text x="80" y="526" font-size="25" fill="#3c4043">틀어진 사이가 다시 붙는 흐름</text>
+<rect x="830" y="474" width="110" height="46" rx="23" fill="#188038"/>
+<text x="885" y="506" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">좋음</text>
+</svg>
