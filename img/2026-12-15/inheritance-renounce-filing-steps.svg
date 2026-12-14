@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" font-family="sans-serif">
+<rect width="1000" height="430" fill="#ffffff"/>
+<text x="500" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#202124">상속포기 접수 순서, 4단계</text>
+<g font-size="21" fill="#202124">
+<rect x="30" y="90" width="215" height="200" rx="14" fill="#e8f0fe" stroke="#1a73e8"/>
+<text x="137" y="130" text-anchor="middle" font-weight="700">① 주민센터</text><text x="137" y="170" text-anchor="middle">서류 6장 발급</text><text x="137" y="200" text-anchor="middle" font-size="18" fill="#5f6368">인감증명서는</text><text x="137" y="224" text-anchor="middle" font-size="18" fill="#5f6368">본인이 직접</text>
+<rect x="268" y="90" width="215" height="200" rx="14" fill="#e8f0fe" stroke="#1a73e8"/>
+<text x="375" y="130" text-anchor="middle" font-weight="700">② 청구서 작성</text><text x="375" y="170" text-anchor="middle">상속포기</text><text x="375" y="198" text-anchor="middle">심판청구서</text><text x="375" y="226" text-anchor="middle" font-size="18" fill="#5f6368">여럿이면 한 장에</text>
+<rect x="506" y="90" width="215" height="200" rx="14" fill="#e8f0fe" stroke="#1a73e8"/>
+<text x="613" y="130" text-anchor="middle" font-weight="700">③ 가정법원 접수</text><text x="613" y="170" text-anchor="middle">마지막 주소지 관할</text><text x="613" y="198" text-anchor="middle">인지 1인 5,000원</text><text x="613" y="226" text-anchor="middle" font-size="18" fill="#5f6368">+ 송달료 별도</text>
+<rect x="744" y="90" width="226" height="200" rx="14" fill="#e6f4ea" stroke="#188038"/>
+<text x="857" y="130" text-anchor="middle" font-weight="700">④ 심판문 도착</text><text x="857" y="170" text-anchor="middle">이때 효력 생김</text><text x="857" y="198" text-anchor="middle">채권자에게</text><text x="857" y="226" text-anchor="middle">사본 보내기</text>
+<text x="500" y="345" text-anchor="middle" font-size="22" font-weight="700" fill="#d93025">①~③은 안 날부터 3개월 안에</text>
+<text x="500" y="385" text-anchor="middle" font-size="18" fill="#5f6368">민법 제1019조·제1041조 (2026년 12월 기준)</text>
+</g></svg>
