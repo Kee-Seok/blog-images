@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="400" fill="#ffffff"/>
+<text x="500" y="68" text-anchor="middle" font-size="38" font-weight="700" fill="#202124">비를 어디서 만났나요</text>
+<rect x="60" y="110" width="420" height="250" rx="18" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<text x="270" y="170" text-anchor="middle" font-size="32" font-weight="700" fill="#1a73e8">밖에서</text>
+<text x="270" y="230" text-anchor="middle" font-size="24" fill="#202124">우산 썼다 → 준비된 대처</text>
+<text x="270" y="272" text-anchor="middle" font-size="24" fill="#202124">흠뻑 맞았다 → 근심 씻김</text>
+<text x="270" y="314" text-anchor="middle" font-size="24" fill="#202124">피할 곳 찾았다 → 도움 구함</text>
+<rect x="520" y="110" width="420" height="250" rx="18" fill="#f7f9fc" stroke="#e1e6ee" stroke-width="2"/>
+<text x="730" y="170" text-anchor="middle" font-size="32" font-weight="700" fill="#b06000">집 안에서</text>
+<text x="730" y="230" text-anchor="middle" font-size="24" fill="#202124">창밖 구경 → 한발 물러선 때</text>
+<text x="730" y="272" text-anchor="middle" font-size="24" fill="#202124">비가 샌다 → 손볼 곳 점검</text>
+<text x="730" y="314" text-anchor="middle" font-size="24" fill="#202124">집에 비 온다 → 살림 변화</text>
+</svg>
