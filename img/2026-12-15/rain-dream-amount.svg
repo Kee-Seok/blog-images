@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="400" fill="#ffffff"/>
+<text x="500" y="68" text-anchor="middle" font-size="38" font-weight="700" fill="#202124">비의 양으로 보는 풀이</text>
+<rect x="60" y="180" width="880" height="16" rx="8" fill="#e8f0fe"/>
+<circle cx="150" cy="188" r="26" fill="#8ab4f8"/><circle cx="500" cy="188" r="26" fill="#4285f4"/><circle cx="850" cy="188" r="26" fill="#1a56db"/>
+<text x="150" y="140" text-anchor="middle" font-size="30" font-weight="700" fill="#202124">보슬비</text>
+<text x="500" y="140" text-anchor="middle" font-size="30" font-weight="700" fill="#202124">소나기</text>
+<text x="850" y="140" text-anchor="middle" font-size="30" font-weight="700" fill="#202124">폭우·장대비</text>
+<text x="150" y="260" text-anchor="middle" font-size="24" fill="#3c4043">작은 도움이</text>
+<text x="150" y="296" text-anchor="middle" font-size="24" fill="#3c4043">조금씩 쌓임</text>
+<text x="500" y="260" text-anchor="middle" font-size="24" fill="#3c4043">짧고 굵은 변화,</text>
+<text x="500" y="296" text-anchor="middle" font-size="24" fill="#3c4043">금방 지나감</text>
+<text x="850" y="260" text-anchor="middle" font-size="24" fill="#3c4043">큰 흐름이 바뀜,</text>
+<text x="850" y="296" text-anchor="middle" font-size="24" fill="#3c4043">피해 없으면 좋은 쪽</text>
+</svg>
