@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="sans-serif">
+<rect width="1000" height="560" fill="#ffffff"/>
+<text x="500" y="48" text-anchor="middle" font-size="30" font-weight="700" fill="#202124">상속포기하면 빚이 내려가는 순서</text>
+<g font-size="22" fill="#202124">
+<rect x="60" y="90" width="200" height="90" rx="14" fill="#e8f0fe" stroke="#1a73e8"/><text x="160" y="130" text-anchor="middle" font-weight="700">1순위</text><text x="160" y="160" text-anchor="middle">자녀·손자녀</text>
+<rect x="290" y="90" width="200" height="90" rx="14" fill="#e8f0fe" stroke="#1a73e8"/><text x="390" y="130" text-anchor="middle" font-weight="700">2순위</text><text x="390" y="160" text-anchor="middle">부모·조부모</text>
+<rect x="520" y="90" width="200" height="90" rx="14" fill="#e8f0fe" stroke="#1a73e8"/><text x="620" y="130" text-anchor="middle" font-weight="700">3순위</text><text x="620" y="160" text-anchor="middle">형제자매</text>
+<rect x="750" y="90" width="200" height="90" rx="14" fill="#e8f0fe" stroke="#1a73e8"/><text x="850" y="130" text-anchor="middle" font-weight="700">4순위</text><text x="850" y="160" text-anchor="middle">4촌 이내 친척</text>
+<text x="275" y="142" text-anchor="middle" font-size="28" fill="#1a73e8">›</text><text x="505" y="142" text-anchor="middle" font-size="28" fill="#1a73e8">›</text><text x="735" y="142" text-anchor="middle" font-size="28" fill="#1a73e8">›</text>
+<text x="500" y="225" text-anchor="middle" font-size="20" fill="#5f6368">같은 순위가 모두 포기해야 다음 순위로 내려가요 (민법 제1000조·제1043조)</text>
+<rect x="60" y="260" width="880" height="120" rx="14" fill="#fff8d6" stroke="#f4b400"/>
+<text x="90" y="300" font-weight="700">배우자 + 자녀가 있고 자녀만 모두 포기하면</text>
+<text x="90" y="340">→ 배우자 혼자 상속인 · 손자녀로 넘어가지 않아요</text>
+<text x="90" y="368" font-size="18" fill="#5f6368">대법원 2023. 3. 23. 결정 2020그42</text>
+<rect x="60" y="400" width="880" height="120" rx="14" fill="#fdecea" stroke="#d93025"/>
+<text x="90" y="440" font-weight="700">배우자까지 모두 포기하면</text>
+<text x="90" y="480">→ 손자녀가 다음 상속인 · 손자녀도 3개월 안에 따로 신고</text>
+<text x="90" y="508" font-size="18" fill="#5f6368">뒷순서 가족의 3개월은 앞 순서 포기를 안 날부터 시작</text>
+</g></svg>
