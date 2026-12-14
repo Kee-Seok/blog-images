@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" font-family="Apple SD Gothic Neo, Noto Sans KR, sans-serif">
+<rect width="1000" height="420" fill="#ffffff"/>
+<text x="500" y="70" text-anchor="middle" font-size="38" font-weight="700" fill="#202124">비 꿈, 기분으로 먼저 나눠 보기</text>
+<rect x="40" y="110" width="290" height="270" rx="18" fill="#e6f4ea"/>
+<text x="185" y="170" text-anchor="middle" font-size="30" font-weight="700" fill="#188038">시원했다</text>
+<text x="185" y="230" text-anchor="middle" font-size="24" fill="#202124">근심이 씻기고</text>
+<text x="185" y="268" text-anchor="middle" font-size="24" fill="#202124">막힌 일이 풀리는 쪽</text>
+<rect x="355" y="110" width="290" height="270" rx="18" fill="#e8f0fe"/>
+<text x="500" y="170" text-anchor="middle" font-size="30" font-weight="700" fill="#1a73e8">담담했다</text>
+<text x="500" y="230" text-anchor="middle" font-size="24" fill="#202124">생활이 차분히</text>
+<text x="500" y="268" text-anchor="middle" font-size="24" fill="#202124">정리되는 때</text>
+<rect x="670" y="110" width="290" height="270" rx="18" fill="#fef7e0"/>
+<text x="815" y="170" text-anchor="middle" font-size="30" font-weight="700" fill="#b06000">춥고 불안했다</text>
+<text x="815" y="230" text-anchor="middle" font-size="24" fill="#202124">마음이 지쳤으니</text>
+<text x="815" y="268" text-anchor="middle" font-size="24" fill="#202124">쉬어 가라는 신호</text>
+</svg>
