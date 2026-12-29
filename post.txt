@@ -1,0 +1,47 @@
+<p data-ke-size="size16"><b>연말정산 소득공제</b>로 뺄 수 있는 금액은 부양가족 한 사람에 150만원, 신용카드는 자녀 수에 따라 최대 250만~400만원입니다. 가족, 국민연금과 건강보험료, 주택자금, 카드값 순서로 보면 빠뜨리지 않습니다. 아래에 내 총급여와 자녀 수로 한도를 찾는 표가 있습니다. 자료는 2027년 1월 15일부터 홈택스에서 볼 수 있습니다. 국세청 안내와 법령을 2026년 12월 29일에 보고 적었습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@6c19cba29e41ee73d6ac5c8fcf1538a121ad7bfe/img/2026-12-29/ded-thumb.jpg" alt="연말정산 소득공제 신용카드 한도 자녀 2명 이상 400만원" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16"><b>소득공제와 세액공제 구분</b></p>
+<p data-ke-size="size16">소득공제는 세금을 매길 소득을 줄여 주고, 세액공제는 나온 세금에서 바로 빼 줍니다. 100만원을 소득공제받으면 세율 15% 구간에서 소득세가 15만원 줄어듭니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@6c19cba29e41ee73d6ac5c8fcf1538a121ad7bfe/img/2026-12-29/ded-check.jpg" alt="국세청 연말정산 체크리스트 소득공제 항목과 세액공제 항목 구분" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">국세상담센터 체크리스트에서 초록색이 연말정산 소득공제 항목입니다. 월세, 의료비, 교육비는 파란색 세액공제라 계산이 따로 갑니다. 제목은 2025년 귀속이지만 구분을 보는 데는 그대로 쓸 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>1. 인적공제</b></p>
+<p data-ke-size="size16">본인, 배우자, 부양가족 한 사람마다 150만원을 뺍니다. 부모님은 60세 이상, 자녀는 20세 이하여야 합니다. 소득금액은 1년에 100만원 이하, 월급만 있다면 총급여 500만원 이하가 기준입니다.</p>
+<p data-ke-size="size16">70세 이상이면 100만원, 장애인이면 200만원을 더 뺍니다. 배우자 없이 자녀를 키우는 한부모는 100만원이 추가됩니다. 형제가 같은 부모님을 각자 올리면 안 되니 누가 받을지 먼저 정해 두세요.</p>
+<p data-ke-size="size16"><b>2. 국민연금과 건강보험료</b></p>
+<p data-ke-size="size16">월급에서 떼인 본인 부담분 전액이 빠집니다. 고용보험료와 장기요양보험료도 같습니다. 한도가 없고, 회사가 대신 낸 절반은 들어가지 않습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@6c19cba29e41ee73d6ac5c8fcf1538a121ad7bfe/img/2026-12-29/ded-special.jpg" alt="국세청 특별소득공제 요약 건강보험 고용보험 주택자금 공제 대상" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">국세청 특별소득공제 표입니다. 보험료와 주택자금이 여기에 묶여 있습니다.</p>
+<p data-ke-size="size16"><b>3. 전세대출 소득공제와 주택청약 소득공제</b></p>
+<p data-ke-size="size16">무주택 세대주가 전세대출을 갚고 있으면 원금과 이자의 40%를 뺍니다. 청약통장은 총급여 7천만원 이하 무주택 세대주나 그 배우자가 대상이고, 1년에 300만원까지 넣은 돈의 40%입니다. 둘을 합쳐 400만원이 한도입니다.</p>
+<p data-ke-size="size16">집을 살 때 받은 담보대출은 이자를 공제합니다. 살 당시 기준시가가 6억원 이하여야 하고, 한도는 상환기간과 금리 방식에 따라 600만~2,000만원입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>4. 신용카드 소득공제 한도</b></p>
+<p data-ke-size="size16">총급여의 25%를 넘게 쓴 금액부터 공제됩니다. 신용카드는 15%, 체크카드와 현금영수증은 30%, 전통시장과 대중교통은 40%입니다.</p>
+<p data-ke-size="size16">한도는 총급여와 자녀 수로 갈립니다. 내 칸을 찾아보세요.</p>
+<table data-ke-align="alignLeft" style="border-collapse:collapse;width:100%"><tbody><tr><th style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">자녀 수</th><th style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">총급여 7천만원 이하</th><th style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">7천만원 초과</th></tr><tr><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">없음</td><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">300만원</td><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">250만원</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">1명</td><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">350만원</td><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">275만원</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">2명 이상</td><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">400만원</td><td style="border:1px solid #dadce0;padding:10px;text-align:center;color:#202124">300만원</td></tr></tbody></table>
+<p data-ke-size="size16">예를 들어 총급여가 4,000만원이면 1,000만원까지는 공제가 없습니다. 신용카드 1,000만원에 체크카드 500만원을 썼다면 500만원의 30%인 150만원이 공제됩니다.</p>
+<p data-ke-size="size16"><b>연말정산 소득공제 신청 방법</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@6c19cba29e41ee73d6ac5c8fcf1538a121ad7bfe/img/2026-12-29/ded-hometax.jpg" alt="홈택스 첫 화면 근로자 소득 세액공제 자료 조회 메뉴" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">1월 15일부터 홈택스 첫 화면의 ‘근로자 소득·세액공제 자료 조회’를 누르고 로그인합니다. 항목별 금액을 확인하고 내려받아 회사에 냅니다. 이것이 연말정산 간소화 자료입니다. 회사가 일괄제공을 쓴다면 1월 19일까지 동의만 하면 됩니다.</p>
+<p data-ke-size="size16">조회된다고 모두 공제되는 것은 아닙니다. 소득이 넘는 가족이 섞였는지는 직접 봐야 합니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@6c19cba29e41ee73d6ac5c8fcf1538a121ad7bfe/img/2026-12-29/ded-guide.jpg" alt="국세청 2026년 귀속 연말정산 종합 안내 근로자 신고안내 리플릿" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">헷갈리는 항목은 국세청 종합 안내의 ‘근로자를 위한 신고안내’에서 찾거나 국번 없이 126으로 물어보면 됩니다.</p>
+<p data-ke-size="size16"><b>내년에 쓰는 돈부터 바뀌는 것</b></p>
+<p data-ke-size="size16">2027년 1월 1일부터 부양가족 소득 기준이 100만원에서 300만원으로 오르고, 대중교통에 따로 주던 40% 공제율은 없어집니다. 이번 연말정산에는 적용되지 않으니 섞어 보지 마세요.</p>
+<p data-ke-size="size16">자료 조회: <a href="https://hometax.go.kr/" target="_blank" rel="noopener">국세청 홈택스</a><br>공식 안내: <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6645&amp;cntntsId=238938" target="_blank" rel="noopener">2026년 귀속 연말정산 종합 안내</a><br>같이 많이 본 글: <a href="https://crowdniwant.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%9D%98%EB%A3%8C%EB%B9%84-%EA%B3%B5%EC%A0%9C-2026-3-%EB%84%98%EC%9D%80-%EB%8F%88%EC%9D%98-15">연말정산 의료비 공제</a></p>
+<p data-ke-size="size16">2026년 12월 29일 국세청, 소득세법, 조세특례제한법 기준입니다.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "연말정산 소득공제 항목에는 무엇이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "인적공제, 국민연금 보험료, 건강보험료와 고용보험료, 주택자금, 주택청약종합저축, 신용카드 등 사용금액이 대표적입니다."}}, {"@type": "Question", "name": "신용카드 소득공제는 얼마부터 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "카드와 현금영수증 사용액이 총급여의 25%를 넘은 금액부터입니다. 신용카드는 15%, 체크카드와 현금영수증은 30%를 공제합니다."}}, {"@type": "Question", "name": "연말정산 간소화 서비스는 언제 열리나요?", "acceptedAnswer": {"@type": "Answer", "text": "2027년 1월 15일에 열립니다. 회사에 자료를 바로 넘기는 일괄제공은 1월 19일까지 동의해야 합니다."}}]}</script>
+<script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script>
