@@ -1,0 +1,44 @@
+<p data-ke-size="size16">혹시 휴대폰이나 인터넷을 해지한 적이 있나요? 그때 못 받은 <b>통신비 환급금</b>은 스마트초이스에서 이름과 주민등록번호만 넣으면 조회됩니다. KT, SK텔레콤, LG유플러스, SK브로드밴드를 한 번에 볼 수 있고 회원가입도 필요 없습니다. 시간은 오전 9시부터 오후 8시까지, 공휴일은 쉽니다. 스마트초이스 안내를 2026년 12월 29일에 보고 적었습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-thumb.jpg" alt="통신비 환급금 스마트초이스 조회 방법" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16"><b>통신비 환급금이 생기는 이유</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-guide.jpg" alt="스마트초이스 통신 미환급액 서비스 안내 화면" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">통신비 미환급금 조회라고 검색하는 분도 많은데 같은 말입니다. 스마트초이스 화면에는 통신 미환급액이라고 적혀 있습니다. 휴대폰이나 인터넷을 해지할 때, 또는 번호이동을 할 때 생기는 돈입니다. 해지하면서 요금을 다 냈는데 며칠 뒤 자동이체로 또 빠져나갔거나, 나중에 할인이 적용돼 더 낸 셈이 된 경우입니다. 가입할 때 맡긴 보증금을 안 찾아간 것도 들어갑니다.</p>
+<p data-ke-size="size16">스마트초이스에 나온 예시를 보면 자동이체 할인 때문에 생긴 470원도 있고, 요금이 두 번 빠져나간 48,340원도 있습니다. 통신사를 옮긴 적이 있다면 한 번 볼 만합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>1. 스마트초이스에서 메뉴 찾기</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-home.jpg" alt="스마트초이스 첫 화면 통신 미환급액 안내 창" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">스마트초이스에 들어가서 위쪽 '환급/혜택'에 있는 '통신 미환급액 조회'를 누릅니다. 12월 29일에는 첫 화면 안내 창의 분홍색 칸에도 바로 가는 버튼이 있었습니다.</p>
+<p data-ke-size="size16"><b>2. 이름과 주민등록번호 넣고 통신사 고르기</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-form.jpg" alt="스마트초이스 통신비 미환급금 조회 이름 주민등록번호 통신사 선택 화면" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">이름과 주민등록번호를 넣고 통신사는 '전체선택'을 누르세요. 예전에 어디를 썼는지 기억나지 않아도 됩니다. SKT, KT, LG유플러스를 고르면 그 통신망을 쓰는 알뜰폰 환급금도 같이 찾아 줍니다.</p>
+<p data-ke-size="size16"><b>3. 동의하고 조회 누르기</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-agree.jpg" alt="스마트초이스 개인정보 수집 동의와 조회 버튼" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">아래로 내려가 '개인정보 수집 및 이용에 동의합니다'에 표시하고 '조회'를 누르면 통신비 환급금 조회가 끝납니다. 받을 돈이 있으면 금액이 나옵니다. 명의도용방지 서비스에 가입한 분은 여기서 조회가 안 됩니다.</p>
+<p data-ke-size="size16"><b>4. 돈이 나오면 환급 신청하기</b></p>
+<p data-ke-size="size16">조회만 하고 나오면 입금되지 않습니다. 신청할 때는 회원가입과 로그인이 필요합니다. 계좌는 통신사 가입자 본인 이름이어야 합니다. 부모님 명의였다면 부모님 계좌로 받아야 합니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-result.jpg" alt="스마트초이스 환급소요기간 2~7일과 통신사 고객센터 번호" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">입금까지는 은행 영업일로 2~7일 정도 걸립니다. 잘 접수됐는지는 '환급신청 결과조회'에서 봅니다. 안 낸 요금이 있으면 그만큼 빠질 수 있어서 처음 본 금액과 달라지기도 합니다.</p>
+<p data-ke-size="size16"><b>조회가 안 되면 통신사에 전화하기</b></p>
+<p data-ke-size="size16">법인, 만 14세 미만, 외국인 가입자는 스마트초이스에서 조회가 제한됩니다. 상태가 통신장애로 나올 때도 신청이 안 됩니다. 이럴 땐 해지한 통신사에 바로 물어보세요.</p>
+<p data-ke-size="size16">KT 휴대폰 080-000-1618, 인터넷·집전화 080-000-9999<br>SK텔레콤 080-011-6000<br>LG유플러스 휴대폰 080-019-7000, 인터넷·집전화 080-851-7001<br>SK브로드밴드 080-8282-106</p>
+<p data-ke-size="size16">먼저 전화가 와서 환급해 준다며 주민등록번호나 계좌를 물으면 끊으세요. 스마트초이스를 운영하는 한국통신사업자연합회는 전화나 팩스로 개인정보를 묻지 않는다고 안내하고 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>케이블TV 환급금은 따로 조회</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ee9abd2aaf45c9f43e42b6d753736cf47c89947b/img/2026-12-29/telecom-tv.jpg" alt="스마트초이스 유료방송 미환급액 조회 화면" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">유료방송을 해지하고 남은 돈은 여기에 안 나옵니다. 같은 '환급/혜택'에 있는 '유료방송 미환급액 조회'를 한 번 더 눌러야 합니다. 셋톱박스 같은 장비 보증금도 이쪽입니다. 문의는 080-080-4278입니다.</p>
+<p data-ke-size="size16">조회하기: <a href="https://www.smartchoice.or.kr/smc/service/refund.do" target="_blank" rel="noopener">스마트초이스 통신 미환급액 조회</a><br>세금 쪽도 궁금하다면: <a href="https://info.crowdniwant.com/entry/%EC%84%B8%EA%B8%88-%ED%99%98%EA%B8%89%EA%B8%88-%EC%A1%B0%ED%9A%8C-2026-%ED%99%88%ED%83%9D%EC%8A%A4%C2%B7%EC%9C%84%ED%83%9D%EC%8A%A4-%EC%96%B4%EB%94%94%EC%84%9C" target="_blank" rel="noopener">세금 환급금 조회</a></p>
+<p data-ke-size="size16">2026년 12월 29일에 확인했습니다. 1월 1일은 공휴일이라 조회가 안 되니 다른 날 들어가세요.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "통신비 환급금은 어디서 조회하나요?", "acceptedAnswer": {"@type": "Answer", "text": "스마트초이스의 통신 미환급액 조회에서 이름과 주민등록번호를 넣으면 됩니다. 오전 9시부터 오후 8시까지이고 공휴일은 쉽니다."}}, {"@type": "Question", "name": "신청하면 언제 들어오나요?", "acceptedAnswer": {"@type": "Answer", "text": "금융기관 영업일 기준으로 2~7일 정도 걸립니다."}}, {"@type": "Question", "name": "알뜰폰도 조회되나요?", "acceptedAnswer": {"@type": "Answer", "text": "SKT, KT, LG유플러스를 선택하면 각 통신망을 쓰는 알뜰폰 사업자의 미환급액도 함께 조회됩니다."}}]}</script>
+<!-- track:start --><script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script><!-- track:end -->
