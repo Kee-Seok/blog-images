@@ -1,0 +1,46 @@
+<p data-ke-size="size16">올해 회사를 그만두고 쉬고 있다면 <b>퇴사자 연말정산</b>은 2027년 5월 1일부터 5월 31일까지 본인이 직접 하면 됩니다. 퇴사할 때 회사가 한 번 계산했지만, 그때 빠진 공제가 있으면 5월에 넣어 돌려받습니다. 돌려받을 돈이 있는지는 아래 ‘결정세액’ 한 칸만 보면 알 수 있습니다. 국세청 안내와 소득세법을 2026년 12월 30일에 보고 적었습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/thumb.jpg" alt="퇴사자 연말정산 신고 기간 2027년 5월 1일부터 5월 31일" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16"><b>중도퇴사자 연말정산, 내 경우 찾기</b></p>
+<ul data-ke-list-type="disc"><li>12월 31일에 다니는 회사가 없음: 빠진 공제가 있으면 5월에 직접 신고</li><li>새 회사에 다님: 새 회사에서 전 회사 월급까지 합쳐 정산</li><li>새 회사에 다니지만 합치지 않음: 5월에 꼭 신고</li></ul>
+<p data-ke-size="size16">회사는 마지막 월급을 줄 때 연말정산을 합니다. 이때 공제 서류를 내지 않았다면 본인 기본공제 150만원과 표준세액공제 13만원만 넣고 계산합니다. 카드값, 의료비, 부양가족은 빠져 있습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/q7054.jpg" alt="국세상담센터 중도퇴사자 연말정산 시기와 종합소득세 신고기간 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">국세상담센터 안내입니다. 중도퇴사자는 퇴사할 때 정산하고 신고는 다음 연도 5월이라고 나옵니다. 화면 속 날짜는 2024년 귀속 기준이라 구분만 보시면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>올해 다시 취직했다면</b></p>
+<p data-ke-size="size16">12월에 다니는 회사가 있으면 그 회사에서 합쳐서 합니다. 전 회사의 근로소득 원천징수영수증을 새 회사에 내면 5월에 따로 신고하지 않아도 됩니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/over.jpg" alt="국세청 종합소득세 개요 2인 이상으로부터 받는 근로소득 확정신고 대상" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">합치지 않았다면 5월에 꼭 신고해야 합니다. 두 회사 월급을 더하면 세금이 늘 수 있고, 신고하지 않으면 가산세가 붙을 수 있습니다.</p>
+<p data-ke-size="size16"><b>1. 퇴사 후 연말정산은 결정세액부터 확인</b></p>
+<p data-ke-size="size16">원천징수영수증에서 ‘결정세액’ 칸을 봅니다. 환급은 이 금액까지만 됩니다. 결정세액이 8만원이면 의료비를 아무리 많이 넣어도 소득세는 8만원까지 돌아옵니다. 0원이면 더 받을 소득세가 없습니다.</p>
+<p data-ke-size="size16">영수증은 회사가 마지막 월급을 준 달의 다음 달 말일까지 주게 되어 있습니다. 못 받았다면 회사가 국세청에 자료를 내는 기한인 3월 10일이 지난 뒤 홈택스에서 찾아보세요.</p>
+<p data-ke-size="size16"><b>2. 다닌 기간에 쓴 돈만 고르기</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/card.jpg" alt="국세상담센터 퇴사 후 신용카드 사용액 소득공제 불가 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">신용카드, 의료비, 보험료, 교육비, 주택자금은 회사에 다닌 기간에 쓴 것만 됩니다. 6월 30일에 그만뒀다면 7월 카드값은 뺍니다. 간소화 자료에는 그 뒤에 쓴 금액도 함께 나올 수 있어서 달을 직접 골라야 합니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/special.jpg" alt="국세청 특별세액공제 중도퇴사자 근로제공기간 지출 기준" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">기부금, 국민연금 보험료, 연금저축과 IRP 납입액은 다릅니다. 퇴사한 뒤에 냈어도 그해에 낸 돈이면 들어갑니다.</p>
+<p data-ke-size="size16"><b>3. 홈택스에서 공제 자료 받기</b></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/home.jpg" alt="홈택스 첫 화면 근로자 소득 세액공제 자료 조회 메뉴" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">2027년 1월 15일부터 홈택스 첫 화면에서 ‘근로자 소득·세액공제 자료 조회’를 누르고 로그인합니다. 근무한 달만 골라 금액을 확인하세요.</p>
+<p data-ke-size="size16"><b>4. 종합소득세 신고 기간에 신고서 내기</b></p>
+<p data-ke-size="size16">로그인한 뒤 세금신고, 종합소득세 신고, 근로소득 신고, 정기신고 순서로 들어갑니다. 회사가 낸 월급 자료를 불러오고 빠진 공제를 채운 다음 환급 계좌를 적어 제출하면 됩니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@305b2531965624c27c74170b840a1d51013811a4/img/2026-12-30/toesa/due.jpg" alt="국세청 종합소득세 신고납부기한 다음연도 5월 1일부터 5월 31일" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">국세청 신고기한 표입니다. 환급금은 보통 6~7월에 들어옵니다. 지방소득세는 따로 신고하는 세금이라, 홈택스 제출이 끝난 화면에서 지방소득세 신고까지 이어서 마쳐야 합니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<p data-ke-size="size16"><b>5월을 놓쳤거나 예전에 퇴사했다면</b></p>
+<p data-ke-size="size16">공제를 덜 받은 채 끝났다면 법정신고기한이 지난 뒤 5년 안에 고쳐 달라고 청구할 수 있습니다. 이것을 경정청구라고 합니다. 몇 해 전에 그만둔 회사 영수증도 꺼내서 결정세액이 남아 있는지 보세요. 신고가 막히면 국번 없이 126 국세상담센터에 물어보면 됩니다.</p>
+<p data-ke-size="size16">신고 화면: <a href="https://hometax.go.kr/" target="_blank" rel="noopener">국세청 홈택스</a><br>공식 안내: <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2225&amp;cntntsId=7665" target="_blank" rel="noopener">종합소득세 신고납부기한</a><br>같이 많이 본 글: <a href="https://crowdniwant.com/entry/%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%86%8C%EB%93%9D%EA%B3%B5%EC%A0%9C-%ED%95%AD%EB%AA%A9-%EC%B4%9D%EC%A0%95%EB%A6%AC">연말정산 소득공제 항목 총정리</a></p>
+<p data-ke-size="size16">2026년 12월 30일 국세청, 소득세법, 국세기본법 기준입니다.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "퇴사자 연말정산은 언제 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "퇴사할 때 회사가 한 번 하고, 그때 빠진 공제는 다음 해 5월 1일부터 5월 31일까지 종합소득세 신고로 본인이 넣습니다."}}, {"@type": "Question", "name": "퇴사한 뒤에 쓴 카드값도 공제되나요?", "acceptedAnswer": {"@type": "Answer", "text": "안 됩니다. 신용카드, 의료비, 보험료, 교육비는 회사에 다닌 기간에 쓴 금액만 공제됩니다. 기부금과 연금계좌 납입액은 그해 전체 금액이 들어갑니다."}}, {"@type": "Question", "name": "결정세액이 0원이면 환급받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "추가로 돌려받을 소득세가 없습니다. 환급은 원천징수영수증에 적힌 결정세액까지만 됩니다."}}]}</script>
+<!-- track:start --><script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script><!-- track:end -->
