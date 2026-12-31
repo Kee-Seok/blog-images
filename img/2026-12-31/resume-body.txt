@@ -1,0 +1,84 @@
+<!-- 형식: 1등복사-양식 -->
+<!-- 제목: 이력서 양식 무료 다운로드, 기본·경력·알바 3종 -->
+<!-- 메인: 이력서 양식 -->
+<!-- 서브: 이력서 양식 다운로드 | 기본 이력서 양식 | 경력 이력서 | 아르바이트 이력서 | 엑셀 이력서 양식 -->
+<!-- 다음 12-31: 첫 화면 10개 중 티스토리 3개(daum_open), 우리 글 없음 | 구글: 직접 못 봄 -->
+<!-- [연구소 통과] 연구소:이력서 양식=쓰기 좋음(4점) 월73,900회 -->
+<!-- 출처: 채용절차의 공정화에 관한 법률·시행령(국가법령정보센터), 고용노동부 기초심사자료 표준양식 2025-06-19, 확인 2026-12-31 -->
+<!-- 의도: 파일 받기 | 이력서를 바로 내야 하는 사람 | 받아서 어느 칸에 무엇을 쓰나 | 파일 내려받기 -->
+<!-- 공식서식: https://www.moel.go.kr/local/seouldongbu/info/policydata/view.do?bbs_seq=20250601103 -->
+<p data-ke-size="size16"><b>이력서 양식</b>, 아무거나 받아 써도 될까요? 네, 꼭 써야 하는 모양이 법으로 정해져 있지 않습니다. 회사가 따로 준 파일이 없다면 아래에서 기본·경력·아르바이트용 세 가지를 회원가입 없이 받아 쓰면 됩니다. 다 채운 예시 한 장도 같이 넣었습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume-thumb.jpg" alt="이력서 양식 3종 무료 다운로드" style="max-width:100%;height:auto" loading="lazy" /></p>
+<!-- 요약:start --><div style="border:1px solid #dadce0;background:#f8f9fa;color:#202124;padding:16px;border-radius:8px"><p data-ke-size="size16"><b>한눈에 보기</b></p><ul style="list-style-type:disc"><li>들어 있는 것: 빈 양식 3장 + 작성 예시 1장</li><li>파일 종류: 워드, 엑셀, PDF</li><li>꼭 채울 칸: 이름, 연락처, 지원 분야, 학력, 경력</li></ul></div><!-- 요약:end -->
+<h2 data-ke-size="size26">이력서 양식 다운로드</h2>
+<p data-ke-size="size16">파일마다 네 장이 다 들어 있습니다. 워드와 엑셀은 필요한 장만 남기고 지우고, PDF는 필요한 쪽만 인쇄하세요.</p>
+<p data-ke-size="size18"><b>① 이력서 양식 워드 파일</b><br><a href="https://raw.githubusercontent.com/Kee-Seok/blog-images/c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume.docx" target="_blank" rel="noopener">내려받기 (.docx)</a></p>
+<p data-ke-size="size18"><b>② 이력서 양식 엑셀 파일</b><br><a href="https://raw.githubusercontent.com/Kee-Seok/blog-images/c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume.xlsx" target="_blank" rel="noopener">내려받기 (.xlsx)</a></p>
+<p data-ke-size="size18"><b>③ 이력서 양식 PDF 파일</b><br><a href="https://raw.githubusercontent.com/Kee-Seok/blog-images/c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume.pdf" target="_blank" rel="noopener">내려받기 (.pdf)</a></p>
+<p data-ke-size="size16">컴퓨터로 쓸 거면 워드가 편합니다. 엑셀 이력서 양식은 아래쪽 시트 이름을 눌러 종류를 고릅니다. PDF는 인쇄해서 손으로 쓸 때 받으세요. 한글 프로그램에서도 워드 파일이 열리지만, 칸 너비가 조금 달라질 수 있으니 내기 전에 한 번 확인하세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">나에게 맞는 이력서 고르기</h2>
+<p data-ke-size="size16">같은 사람이라도 어디에 내느냐에 따라 앞에 둘 내용이 다릅니다.</p>
+<table style="border-collapse:collapse;width:100%" border="1"><tbody><tr><th style="border:1px solid #dadce0;padding:10px;color:#202124;background:#f1f3f4">지원하는 곳</th><th style="border:1px solid #dadce0;padding:10px;color:#202124;background:#f1f3f4">고를 양식</th><th style="border:1px solid #dadce0;padding:10px;color:#202124;background:#f1f3f4">힘줘 쓸 칸</th></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124">신입·일반 사무직</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">기본 이력서</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">학력과 자격증</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124">이직·경력직</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">경력 이력서</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">최근 회사에서 낸 성과</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124">카페·편의점·매장</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">아르바이트 이력서</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">일할 수 있는 요일과 시간</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124">회사가 준 양식이 있을 때</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">그 회사 양식</td><td style="border:1px solid #dadce0;padding:10px;color:#202124">공고에 적힌 파일 형식</td></tr></tbody></table>
+<p data-ke-size="size16">채용 공고에 "자사 양식"이라고 적혀 있으면 그 파일이 먼저입니다. 다른 양식으로 내면 서류를 다시 내라고 하거나 받아 주지 않을 수 있습니다.</p>
+<h2 data-ke-size="size26">기본 이력서 양식 칸별로 쓰는 법</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume-basic.jpg" alt="기본 이력서 양식 빈 파일 미리보기" style="max-width:100%;height:auto" loading="lazy" /></p>
+<p data-ke-size="size16"><b>인적 사항</b>에는 지금 바로 받을 수 있는 전화번호와 이메일을 적습니다. 주소는 동까지만 써도 되는지 공고를 보고 정하세요. 지원 분야는 공고에 나온 이름을 그대로 옮기는 게 안전합니다.</p>
+<p data-ke-size="size16"><b>학력</b>은 최근 것부터 적습니다. 대학을 나왔다면 대학교와 고등학교 두 줄이면 충분합니다. 아직 다니고 있으면 '재학', 곧 마치면 '졸업 예정'이라고 씁니다.</p>
+<p data-ke-size="size16"><b>자격증</b>은 이름을 줄이지 않습니다. '컴활' 대신 '컴퓨터활용능력 2급'이라고 쓰고, 취득일은 자격증에 찍힌 날짜와 맞춥니다.</p>
+<p data-ke-size="size16"><b>경력</b>이 없는 신입이라면 그 줄을 지우고 교육·대외 활동 줄을 늘리세요. 빈칸을 잔뜩 남기는 것보다 보기 좋습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">경력 이력서는 숫자 한 줄이 중요합니다</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume-career.jpg" alt="경력 이력서 양식 핵심 역량과 성과 칸" style="max-width:100%;height:auto" loading="lazy" /></p>
+<p data-ke-size="size16">경력직은 맨 위 '핵심 역량' 세 줄부터 채웁니다. 몇 년 동안 무슨 일을 했고, 무엇을 잘하는지만 짧게 씁니다. 회사는 최근 다닌 곳이 위로 오게 놓으세요.</p>
+<p data-ke-size="size16">맡은 일과 성과는 칸을 나눴습니다. 맡은 일에 '비품 구매'라고 썼다면 성과에는 '거래처 5곳 견적을 비교해 구매비 8% 줄임'처럼 숫자를 붙입니다. 이 문장은 보기로 든 것이니 본인이 증명할 수 있는 숫자로 바꾸세요.</p>
+<p data-ke-size="size16">입사일과 퇴사일은 경력증명서와 같아야 합니다. 기억이 흐리면 <a href="https://info.crowdniwant.com/entry/%EA%B2%BD%EB%A0%A5%EC%A6%9D%EB%AA%85%EC%84%9C-%EB%B0%9C%EA%B8%89-2026-%ED%87%B4%EC%82%AC-3%EB%85%84-%EC%95%88%EC%9D%B4%EB%A9%B4-%ED%9A%8C%EC%82%AC%EA%B0%80-%EC%A6%89%EC%8B%9C">경력증명서 발급받는 방법</a>을 먼저 보고 날짜를 맞추는 게 좋습니다.</p>
+<h2 data-ke-size="size26">아르바이트 이력서는 시간표부터</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume-parttime.jpg" alt="아르바이트 이력서 양식 요일별 시간 칸" style="max-width:100%;height:auto" loading="lazy" /></p>
+<p data-ke-size="size16">매장에서는 언제 나올 수 있는지가 가장 궁금합니다. 그래서 요일 칸을 따로 만들었습니다. '18~23시'처럼 시작과 끝 시간을 적고, 못 나오는 요일은 '불가'라고 쓰세요.</p>
+<p data-ke-size="size16">음식을 다루는 곳이라면 보건증 칸도 채웁니다. 아직 없으면 '발급 중'에 표시하고 면접 때 나오는 날짜를 말하면 됩니다. 집 주소는 동까지만 적어도 통근 거리를 짐작할 수 있습니다.</p>
+<h2 data-ke-size="size26">다 채운 이력서 예시</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume-sample.jpg" alt="기본 이력서 작성 예시 홍길동" style="max-width:100%;height:auto" loading="lazy" /></p>
+<p data-ke-size="size16">이름과 회사는 지어낸 것입니다. 볼 곳은 날짜 모양입니다. '2023.04~2026.11'처럼 처음부터 끝까지 같은 꼴로 맞추면 훨씬 단정해 보입니다. 맡은 일은 한 칸에 두 가지까지만 적었습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">사진·키·가족 칸은 왜 없나요?</h2>
+<p data-ke-size="size16">채용절차법 제4조의3 때문입니다. 회사는 일하는 데 필요하지 않은데도 아래 내용을 이력서에 적으라고 요구하면 안 됩니다.</p>
+<ul style="list-style-type:disc" data-ke-list-type="disc"><li>키, 몸무게, 용모 같은 신체 조건</li><li>출신 지역, 결혼 여부, 재산</li><li>부모·자녀·형제자매의 학력, 직업, 재산</li></ul>
+<p data-ke-size="size16">어기면 같은 법 제17조에 따라 500만원 이하 과태료 대상입니다(국가법령정보센터 law.go.kr 확인). 이 법은 직원이 늘 30명 이상인 사업장에 적용되고, 공무원 채용은 빠집니다. 사진 칸은 이 목록에 그대로 적혀 있지 않습니다. 그래서 양식에서는 뺐지만, 공고에서 사진을 달라고 하면 회사 안내를 따르면 됩니다.</p>
+<h2 data-ke-size="size26">고용노동부 표준 이력서도 있습니다</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@c5cc7b6f2ad5bb5000c56f8d08f6c16c54aa4a12/img/2026-12-31/resume-moel.jpg" alt="고용노동부 기초심사자료 표준양식 내려받기 화면" style="max-width:100%;height:auto" loading="lazy" /></p>
+<p data-ke-size="size16">고용노동부는 응시원서·이력서·자기소개서를 묶은 표준양식을 누리집에 올려 두었습니다. 의무로 쓰는 서식은 아니고, 회사에 쓰라고 권하는 양식입니다. <a href="https://www.moel.go.kr/local/seouldongbu/info/policydata/view.do?bbs_seq=20250601103" target="_blank" rel="noopener">고용노동부 표준양식 화면</a>에서 첨부 줄의 '다운로드'를 누르면 한글 파일(hwpx)을 받습니다.</p>
+<h2 data-ke-size="size26">보내기 전에 확인할 것</h2>
+<p data-ke-size="size16">파일 이름은 '이력서_홍길동_총무'처럼 이름과 지원 분야가 보이게 바꿉니다. 메일로 낼 때는 PDF로 저장하면 받는 쪽에서 칸이 틀어지지 않습니다. 워드에서는 '다른 이름으로 저장'에서 PDF를 고르면 됩니다. 공고에 파일 형식이 적혀 있으면 그걸 따르세요.</p>
+<p data-ke-size="size16">사실과 다른 내용은 한 줄도 넣지 마세요. 채용절차법 제6조는 채용서류를 거짓으로 쓰지 못하게 합니다. 자격증 점수나 근무 기간을 부풀리면 나중에 합격이 취소될 수도 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">떨어지면 이력서를 돌려받을 수 있나요?</h2>
+<p data-ke-size="size16">종이로 낸 서류는 돌려 달라고 할 수 있습니다. 회사가 정한 청구 기간 안에 요청하면 되는데, 그 기간은 채용 여부가 정해진 날 뒤 14일에서 180일 사이입니다. 회사는 요청받은 날부터 14일 안에 보내야 합니다.</p>
+<p data-ke-size="size16">홈페이지나 메일로 낸 이력서, 회사가 달라고 하지 않았는데 스스로 낸 서류는 돌려받는 대상이 아닙니다. 다니던 회사를 아직 정리하지 않았다면 <a href="https://info.crowdniwant.com/entry/%EC%82%AC%EC%A7%81%EC%84%9C-%EC%96%91%EC%8B%9D-%EB%AC%B4%EB%A3%8C-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-3%EC%A2%85-%ED%87%B4%EC%82%AC-%EC%82%AC%EC%9C%A0-%EC%98%88%EC%8B%9C-2026">사직서 양식과 퇴사 사유 예시</a>도 미리 받아 두세요.</p>
+<p data-ke-size="size16">법 내용은 2026년 12월 31일에 국가법령정보센터의 채용절차법과 시행령에서 확인했습니다.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "이력서 양식은 법으로 정해져 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "꼭 써야 하는 양식은 없습니다. 고용노동부가 표준양식을 만들어 회사에 사용을 권장하고 있습니다."}}, {"@type": "Question", "name": "이력서에 키나 가족 직업을 적어야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "상시 30명 이상 사업장은 직무에 필요하지 않은 신체 조건, 출신 지역, 결혼 여부, 가족의 학력과 직업을 적으라고 요구할 수 없습니다."}}, {"@type": "Question", "name": "제출한 이력서를 돌려받을 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "종이로 낸 서류는 회사가 정한 청구 기간 안에 요청하면 돌려받을 수 있습니다. 홈페이지나 메일로 낸 서류는 대상이 아닙니다."}}]}</script>
+<!-- track:start --><script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script><!-- track:end -->
