@@ -1,0 +1,66 @@
+<p data-ke-size="size16">혹시 소득이 조금 넘어서 근로장려금에서 떨어졌나요? 올해부터 기준이 넓어집니다. 혼자 살면서 한 해 2,400만원을 버는 분이라면 작년 소득으로는 안 되지만 올해 소득으로는 조건에 듭니다.</p>
+<p data-ke-size="size16">올해 5월에 신청하는 <b>근로장려금 조건</b>은 두 가지입니다. 2026년에 부부가 번 돈을 합쳐 혼자 사는 집은 2,200만원, 홑벌이는 3,200만원, 맞벌이는 4,400만원보다 적어야 합니다. 그리고 가족 재산이 2억 4,000만원보다 적어야 합니다. 받는 돈은 최대 330만원입니다.</p>
+<p data-ke-size="size16">소득 기준이 2,600만원으로 올랐다는 소식도 맞습니다. 다만 그 기준은 2027년에 번 돈부터 씁니다. 국세청 안내와 개정된 조세특례제한법을 2027년 1월 2일에 확인해 나눠 적었습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-thumb.jpg" alt="근로장려금 조건 2027 신청자격 총정리" style="max-width:100%;height:auto" loading="lazy"/></p>
+<h2 data-ke-size="size26">근로장려금 조건, 어느 해 소득으로 보나</h2>
+<p data-ke-size="size16">헷갈리는 까닭은 올해 신청 안에 두 기준이 섞여 있어서입니다. 언제 신청하느냐가 아니라 언제 번 돈이냐로 갈립니다.</p>
+<table style="width:100%;border-collapse:collapse;color:#202124" data-ke-align="alignLeft"><tbody><tr><th style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">가구</th><th style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">2026년 소득<br>(올해 3월·5월 신청)</th><th style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">2027년 소득<br>(올해 9월 신청부터)</th></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">단독</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">2,200만원 미만<br>최대 165만원</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">2,600만원 미만<br>최대 180만원</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">홑벌이</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">3,200만원 미만<br>최대 285만원</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">3,700만원 미만<br>최대 310만원</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">맞벌이</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">4,400만원 미만<br>최대 330만원</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">5,200만원 미만<br>최대 360만원</td></tr></tbody></table>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-01-amount.jpg" alt="국세청 근로장려금 가구별 총소득기준금액과 최대지급액 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">국세청 누리집에는 아직 왼쪽 기준이 나옵니다. 5월에 신청할 분은 이 숫자로 보면 됩니다.</p>
+<p data-ke-size="size16">표의 최대 금액은 누구나 받는 돈이 아닙니다. 혼자 사는 분이라면 한 해 400만원에서 900만원을 벌 때 165만원이 나오고, 그보다 많이 벌수록 조금씩 줄다가 2,200만원에서 0원이 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">우리 집은 단독일까, 홑벌이일까</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-03-house.jpg" alt="국세청 근로장려금 단독가구 홑벌이가구 정의" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16"><b>단독가구</b>: 배우자도, 18세 미만 자녀도, 70세 이상 부모님도 없는 집<br><b>홑벌이가구</b>: 배우자가 한 해 300만원보다 적게 벌었거나, 배우자 없이 18세 미만 자녀나 70세 이상 부모님과 사는 집<br><b>맞벌이가구</b>: 부부가 각자 300만원 이상 번 집</p>
+<p data-ke-size="size16">배우자가 잠깐 아르바이트를 해서 250만원을 벌었다면 홑벌이입니다. 300만원을 채웠다면 맞벌이로 봅니다. 혼자 벌며 부모님을 모시는 경우에는 부모님의 한 해 소득금액이 100만원 이하이고 주민등록상 같이 살아야 홑벌이로 인정됩니다.</p>
+<h2 data-ke-size="size26">근로장려금 소득 기준에 들어가는 돈</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-04-income.jpg" alt="국세청 총소득과 총급여액 등 비교 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">월급만 세지 않습니다. 장사해서 번 돈, 이자와 배당, 연금까지 더합니다. 월급은 세금을 떼기 전 금액으로 보고, 퇴직금과 집을 팔아 남긴 돈은 뺍니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-05-rate.jpg" alt="근로장려금 업종별 조정률 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">장사하는 분은 매출 전부를 소득으로 치지 않습니다. 매출에 업종마다 정해진 비율을 곱합니다. 음식점은 40%라서 한 해 매출이 5,000만원이면 소득은 2,000만원으로 봅니다. 소매업은 25%, 배달이나 강사처럼 몸으로 일하는 프리랜서는 대개 90%입니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">근로장려금 재산 기준, 빚은 빼 주지 않습니다</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-02-rule.jpg" alt="국세청 근로장려금 신청자격 소득요건 재산요건 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">국세청 화면에는 2025년 소득 기준이 적혀 있습니다. 올해 5월 신청은 한 해씩 밀려서 2026년 소득과 2026년 6월 1일의 재산을 봅니다.</p>
+<p data-ke-size="size16">집, 땅, 자동차, 전세금, 예금을 가족 것까지 모두 더합니다. 대출은 빼지 않습니다. 2억원짜리 집에 대출이 1억 5,000만원 있어도 재산은 2억원입니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-10-cut.jpg" alt="근로장려금 재산 1억 7천만원 이상 50% 지급 기준 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">재산이 1억 7,000만원 이상이면 절반만 나옵니다. 계산된 금액이 160만원이었다면 80만원을 받습니다. 부모님과 주소가 같으면 부모님 집도 더해집니다. 혼자 벌어 혼자 쓰더라도 여기서 떨어지는 경우가 있습니다. 주소 문제는 <a href="https://crowdniwant.com/entry/%EB%B6%80%EB%AA%A8%EB%8B%98-%EB%AA%85%EC%9D%98-%EC%A7%91-%EA%B1%B0%EC%A3%BC-%EC%8B%9C-%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88-%EB%8B%A8%EB%8F%85%EA%B0%80%EA%B5%AC-%EC%9D%B8%EC%A0%95%EB%90%A0%EA%B9%8C-2026%EB%85%84-%ED%8C%A9%ED%8A%B8%EC%B2%B4%ED%81%AC">부모님 집에 살 때 단독가구로 인정되는지</a>에 따로 적어 두었습니다.</p>
+<h2 data-ke-size="size26">소득과 재산이 맞아도 안 되는 사람</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-12-except.jpg" alt="국세청 근로장려금 신청할 수 없는 사람 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">· 한국 국적이 없는 사람(한국인과 결혼했거나 한국 국적 자녀를 키우면 가능)<br>· 다른 사람의 부양자녀로 올라 있는 사람<br>· 변호사 같은 전문직 사업을 하는 사람과 그 배우자<br>· 12월 31일에 계속 일하고 있으면서 월급이 평균 500만원 이상인 사람과 그 배우자</p>
+<p data-ke-size="size16">마지막 줄은 연말에 취직한 분이 놓치기 쉽습니다. 12월에 들어가 한 달 월급만 받았더라도 평균이 500만원 이상이면 빠집니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">새 근로장려금 조건은 9월부터</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-06-new.jpg" alt="2027년 근로장려금 소득요건 최대지급액 인상 비교 국세청 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">작년 8월 국세청이 낸 안내입니다. 그때는 계획이었지만 12월 2일 국회를 통과했고 12월 22일 법으로 나왔습니다. 맞벌이는 한 해 800만원에서 1,800만원 사이를 벌 때 가장 많은 360만원을 받게 됩니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-07-graph.jpg" alt="근로장려금 지급액 그래프와 2027년 1월 1일 이후 적용 시기" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">법에는 2026년까지 번 돈은 옛 기준을 쓴다고 적혀 있습니다. 회사만 다니는 분은 올해 상반기 소득으로 9월에 신청할 때 새 기준을 처음 만납니다. 장사하는 분은 2028년 5월입니다.</p>
+<h2 data-ke-size="size26">근로장려금 신청 기간과 방법</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-08-when.jpg" alt="국세청 근로장려금 정기신청 반기신청 기간 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16"><b>3월 1일~15일</b>: 회사 월급만 있는 분. 2026년 하반기 소득으로 신청합니다. 작년 9월에 이미 신청했다면 다시 하지 않아도 됩니다.<br><b>5월</b>: 월급, 장사, 프리랜서 모두 가능합니다. 세법에 정해진 기간은 5월 1일부터 31일까지입니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-09-pay.jpg" alt="근로장려금 반기신청 지급기한 2027년 6월 30일 안내 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">3월에 신청하면 6월 30일까지, 5월에 신청하면 9월 말까지 들어옵니다. 5월을 놓치고 늦게 내면 계산된 금액의 95%만 나옵니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@68a6d91e7b5c34006d75229e6a606bbcb40bfefe/img/2027-01-02/eitc-11-hometax.jpg" alt="홈택스 첫 화면 로그인" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">내가 근로장려금 대상으로 안내됐는지도 홈택스에서 볼 수 있습니다. 로그인한 뒤 <b>장려금·연말정산·전자기부금</b>을 누르고 <b>근로·자녀장려금</b>, <b>신청하기</b> 순서로 들어갑니다. 안내문을 받았다면 1544-9944로 전화해도 됩니다. 안내문이 없어도 조건이 맞으면 직접 신청할 수 있습니다.</p>
+<p data-ke-size="size16">신청하는 곳: <a href="https://www.hometax.go.kr" target="_blank" rel="noopener">국세청 홈택스</a><br>조건 자세히 보기: <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2452&amp;cntntsId=7783" target="_blank" rel="noopener">국세청 근로장려금 신청자격</a></p>
+<p data-ke-size="size16">금액과 날짜는 2027년 1월 2일 국세청 누리집, 조세특례제한법(2026년 12월 22일 개정) 제100조의3과 부칙 제61조에서 확인했습니다.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "2027년 5월 근로장려금 소득 기준은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "2026년 부부 합산 소득이 단독 2,200만원, 홑벌이 3,200만원, 맞벌이 4,400만원 미만이어야 합니다."}}, {"@type": "Question", "name": "2,600만원으로 오른 기준은 언제부터 쓰나요?", "acceptedAnswer": {"@type": "Answer", "text": "2027년에 번 소득부터입니다. 근로소득만 있으면 2027년 9월 반기신청, 사업소득이 있으면 2028년 5월 정기신청부터 적용됩니다."}}, {"@type": "Question", "name": "대출이 있으면 재산에서 빼 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "빼지 않습니다. 가구원 재산 합계가 2억 4,000만원 미만이어야 하고, 1억 7,000만원 이상이면 계산된 금액의 50%만 지급합니다."}}]}</script>
+<!-- track:start --><script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script><!-- track:end -->
