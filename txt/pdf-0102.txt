@@ -1,0 +1,83 @@
+<!-- 제목: PDF 용량 줄이기, 1MB 이하로 맞추는 무료 방법 -->
+<!-- 메인: PDF 용량 줄이기 -->
+<!-- 서브: PDF 파일 용량 줄이기 | PDF 용량 줄이기 사이트 | PDF 압축 -->
+<!-- 검색어: PDF 용량 줄이기 -->
+<!-- 다음: 첫 화면 티스토리 2개, 우리 글 없음 (2027-01-02) -->
+<!-- [연구소 통과] 연구소:PDF 용량 줄이기=쓰기 좋음(3점) 월28,890회 -->
+<!-- 의도: PDF 용량 줄이기 | 첨부가 안 올라가 급한 사람 | 어디서 누르나·몇 MB까지 | 답 → 결과 표 → 사이트 → 목표 크기 → 맥·아이폰 → 오피스 → 안 줄 때 -->
+<!-- 근거: 시험 파일 직접 측정 2027-01-02, Apple·Microsoft·Google·iLovePDF·PDF24 공식 화면 -->
+<p data-ke-size="size16">PDF 용량 줄이기는 무료 사이트에 파일을 올리고 <b>압축</b> 단추를 누르면 끝납니다. 스캔한 5쪽짜리 시험 파일이 8.14MB에서 912.89KB로, 90% 줄었어요. 윈도우·맥·휴대폰 모두 되고 가입도 필요 없습니다. “1MB 이하만 가능” 같은 제한이 있으면 크기를 숫자로 정해 주는 사이트를 쓰면 됩니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/thumb-pdf-size.jpg" alt="PDF 용량 줄이기, 8.1MB를 0.7MB로 줄인 결과" style="max-width:100%;height:auto" /></p>
+<!-- 요약:start --><div style="margin:1.4em 0;padding:16px 18px;background:#f7f9fc;border:1px solid #e1e6ee;border-radius:12px;color:#202124"><p style="margin:0 0 8px;font-weight:700;color:#202124">내 상황에 맞는 방법</p><ul style="margin:0;padding-left:20px;line-height:1.7;color:#202124"><li>빨리 줄이기만 하면 된다: iLovePDF, 3번 누르면 끝</li><li>1MB·5MB처럼 정해진 크기가 있다: PDF24의 ‘목표 크기’</li><li>맥·아이폰: 미리보기 → 내보내기 → ‘화면에 맞게 이미지 최적화’</li><li>주민등록번호가 든 서류(윈도우): 인터넷 없이 도는 PDF24 Creator</li></ul></div><!-- 요약:end -->
+<!-- 훅:start --><p data-ke-size="size16" style="background:#fff8e1;border-left:4px solid #fbc400;padding:10px 12px;color:#202124">줄이려다 더 커지는 파일도 있어요. 글자만 든 82.6KB 파일을 맥에서 다시 저장했더니 974.6KB로 약 12배가 됐습니다. 어떤 파일이 그런지는 아래 ‘안 줄어들 때’에 적었습니다.</p><!-- 훅:end -->
+<h2 data-ke-size="size26">같은 파일을 다섯 가지로 줄여 본 결과</h2>
+<p data-ke-size="size16">PDF 파일 용량 줄이기 방법이 여러 개라 시험용 PDF를 두 개 만들어 비교했습니다. 하나는 종이를 스캔한 것처럼 만든 5쪽, 하나는 글자로만 된 5쪽입니다. 2027년 1월 2일에 직접 돌린 숫자입니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/0-result.png" alt="PDF 파일 용량 줄이기 방법별 결과 그래프" style="max-width:100%;height:auto" /></p>
+<table style="border-collapse:collapse;width:100%" data-ke-align="alignLeft"><thead><tr><th style="border:1px solid #dadce0;padding:8px;color:#202124;background:#f1f3f4">방법</th><th style="border:1px solid #dadce0;padding:8px;color:#202124;background:#f1f3f4">스캔 PDF (8.14MB)</th><th style="border:1px solid #dadce0;padding:8px;color:#202124;background:#f1f3f4">글자 PDF (82.6KB)</th></tr></thead><tbody><tr><td style="border:1px solid #dadce0;padding:8px;color:#202124">iLovePDF 권장 압축률</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">912.89KB</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">77.67KB</td></tr><tr><td style="border:1px solid #dadce0;padding:8px;color:#202124">iLovePDF 최대 압축률</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">358.88KB</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">안 재 봄</td></tr><tr><td style="border:1px solid #dadce0;padding:8px;color:#202124">PDF24 기본값</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">1.10MB</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">50.71KB</td></tr><tr><td style="border:1px solid #dadce0;padding:8px;color:#202124">PDF24 목표 크기 1MB</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">752.66KB</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">안 재 봄</td></tr><tr><td style="border:1px solid #dadce0;padding:8px;color:#202124">맥 ‘화면에 맞게 이미지 최적화’</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">2.87MB</td><td style="border:1px solid #dadce0;padding:8px;color:#202124">974.6KB (커짐)</td></tr></tbody></table>
+<p data-ke-size="size16">표에서 볼 건 하나입니다. <b>사진이나 스캔이 든 PDF는 확 줄고, 글자만 든 PDF는 줄일 게 별로 없습니다.</b> 맥 숫자는 맥에 들어 있는 PDF 기능에 같은 옵션을 켜서 잰 값이라 화면에서 눌렀을 때와 조금 다를 수 있습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">설치 없이 3번 눌러 줄이기 (iLovePDF)</h2>
+<p data-ke-size="size16"><a href="https://www.ilovepdf.com/ko/compress_pdf" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">iLovePDF 압축 화면</a>은 설치가 필요 없는 PDF 용량 줄이기 사이트입니다. 열고 빨간 단추로 파일을 고르세요.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/1-ilove-select.png" alt="PDF 용량 줄이기 사이트 iLovePDF 파일 선택 화면" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">오른쪽에서 압축 정도를 고르세요. 처음엔 가운데 <b>권장 압축률</b>이면 충분합니다. 더 작아야 할 때만 ‘최대 압축률’로 바꾸면 됩니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/2-ilove-level.png" alt="iLovePDF 압축 레벨 고르는 화면" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">끝나면 얼마나 줄었는지 숫자가 나오고, 빨간 단추로 내려받습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/3-ilove-done.png" alt="PDF 압축 결과 8.14MB에서 912.89KB" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">무료는 한 번에 파일 2개, 200MB까지입니다. 올린 파일은 2시간 안에 지워진다고 안내하고 있습니다.</p>
+<h2 data-ke-size="size26">“1MB 이하”로 맞춰야 할 때는 PDF24</h2>
+<p data-ke-size="size16">입사 지원이나 서류 접수 화면은 크기를 딱 정해 둔 곳이 많죠. 이럴 땐 여러 번 줄여 보지 말고 원하는 크기를 숫자로 넣는 게 빠릅니다. 파일을 올린 다음 ‘이미지 품질’ 옆 <b>톱니바퀴</b>를 누르세요.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/4-p24-option.png" alt="PDF24 추가 옵션에서 목표 크기 찾기" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">맨 윗줄 ‘목표 크기: 최대’ 오른쪽 네모에 체크하고 숫자를 적습니다. 단위는 KB와 MB 중에 고르세요. 창을 닫고 주황색 <b>압축</b>을 누르면 됩니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/5-p24-target.png" alt="PDF 목표 크기 1MB 입력" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/6-p24-done.png" alt="PDF 용량 줄이기 결과 752.66KB 목표 달성" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">1MB라고 적었더니 752.66KB로 나왔습니다. 이 사이트는 개수나 시간 제한이 없고, 파일은 1시간 뒤 지운다고 적혀 있습니다.</p>
+<p style="text-align:center"><a href="https://tools.pdf24.org/ko/compress-pdf" target="_blank" rel="noopener" style="display:inline-block;max-width:420px;padding:14px 26px;background:#1a73e8;color:#ffffff;font-weight:700;border-radius:10px;text-decoration:none">PDF24에서 원하는 크기로 줄이기</a></p>
+<h2 data-ke-size="size26">맥은 미리보기로 바로</h2>
+<p data-ke-size="size16">맥은 따로 깔 게 없습니다. PDF를 미리보기로 열고 파일 → 내보내기를 누른 뒤 <b>화면에 맞게 이미지 최적화</b>에 체크하고 저장하세요.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/7-mac-steps.png" alt="맥 미리보기 PDF 용량 줄이기 순서" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">바로 옆에 ‘JPEG로 이미지 저장’도 있는데, 시험 파일은 이것만 켰을 때 8.14MB 그대로였습니다. 스캔 파일은 이미 JPEG 사진인 경우가 많기 때문입니다. 줄어드는 건 ‘화면에 맞게’ 쪽입니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/8-mac-compare.jpg" alt="PDF 압축 전후 글자 선명도 비교" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">같은 자리를 키워 보면 가장자리가 살짝 부드러워진 정도입니다. 읽는 데는 문제가 없었습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">아이폰도 같은 메뉴가 있어요</h2>
+<p data-ke-size="size16">아이폰 미리보기 앱에서 PDF를 열고 파일 이름 옆 단추 → 내보내기로 들어갑니다. 포맷을 PDF로 두고 ‘화면에 맞게 이미지 최적화’를 켜세요. 파일 앱에서 길게 눌러 나오는 ‘압축’은 ZIP으로 묶는 기능이라 PDF 자체는 작아지지 않습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/10-iphone-steps.png" alt="아이폰 PDF 용량 줄이기 순서" style="max-width:100%;height:auto" /></p>
+<h2 data-ke-size="size26">엑셀·파워포인트·워드는 저장할 때 미리</h2>
+<p data-ke-size="size16">원본 문서가 있다면 만들어진 PDF를 줄이는 것보다 다시 저장하는 편이 깔끔합니다. 엑셀과 파워포인트는 PDF로 저장하는 창에서 <b>최소 크기(온라인 게시)</b>를 고르세요.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@ebc21cebf9ec99fc2ba18a29bbd1b61fb4ce59f7/img/2027-01-02-pdf/9-office-steps.png" alt="엑셀 파워포인트 PDF 최소 크기 저장 순서" style="max-width:100%;height:auto" /></p>
+<p data-ke-size="size16">워드는 사진부터 줄입니다. 사진을 누르고 그림 서식 → <b>그림 압축</b>에서 ‘이 그림에만 적용’ 체크를 빼면 문서 안 사진이 한꺼번에 줄어듭니다. 그다음 PDF로 저장하면 됩니다.</p>
+<h2 data-ke-size="size26">신분증·계약서는 인터넷에 올리지 마세요</h2>
+<p data-ke-size="size16">지워 준다고 해도 남의 컴퓨터에 한 번 올라가는 건 맞습니다. 주민등록번호나 계좌번호가 있으면 윈도우는 <a href="https://tools.pdf24.org/ko/creator" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">PDF24 Creator</a>를 깔아서 쓰세요. 회사에서도 무료이고, 파일이 내 컴퓨터 밖으로 나가지 않는 프로그램입니다. 맥과 아이폰은 위의 미리보기가 같은 역할을 합니다. 회사 컴퓨터라면 프로그램을 깔아도 되는지 먼저 물어보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<!-- 본문중간광고 --><ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">안 줄어들거나 오히려 커질 때</h2>
+<ul data-ke-list-type="disc" style="line-height:1.8"><li><b>글자만 있는 파일</b>: 이미 작습니다. 맥에서 다시 저장하지 말고 원본을 그대로 내세요.</li><li><b>한 번 줄인 파일</b>: 또 줄이면 글자만 흐려지기 쉬워요. 원본에서 더 센 단계로 새로 줄이세요.</li><li><b>그래도 크면</b>: 필요한 쪽만 남기세요. 20쪽 중 3쪽만 내면 되는 서류도 많습니다.</li><li><b>스캔을 다시 할 수 있으면</b>: 컬러 대신 흑백, 해상도는 한 단계 낮게 잡으면 처음부터 작게 나와요.</li></ul>
+<h2 data-ke-size="size26">자주 묻는 질문</h2>
+<h3 data-ke-size="size23">PDF 용량을 줄이면 글자가 흐려지나요?</h3>
+<p data-ke-size="size16">스캔한 서류는 사진이라 조금 흐려질 수 있습니다. 워드나 엑셀에서 바로 만든 글자는 사진이 아니라서 해상도를 낮춰도 그대로 또렷해요. 줄인 뒤 도장과 작은 숫자만 크게 키워서 확인하세요.</p>
+<h3 data-ke-size="size23">메일에는 몇 MB까지 붙일 수 있나요?</h3>
+<p data-ke-size="size16">개인 지메일은 첨부파일을 모두 합쳐 25MB까지입니다. 넘으면 구글 드라이브 링크로 바뀌어 들어가요. 회사 메일이나 접수 사이트는 제한이 저마다 다르니 첨부 칸 옆 안내를 먼저 보세요.</p>
+<h3 data-ke-size="size23">안드로이드폰에서도 되나요?</h3>
+<p data-ke-size="size16">됩니다. 크롬 같은 인터넷 앱으로 PDF24나 iLovePDF에 들어가면 컴퓨터와 같은 순서로 줄일 수 있어요. 앱을 따로 깔지 않아도 됩니다.</p>
+<p data-ke-size="size16">확인한 곳(2027년 1월 2일): <a href="https://support.apple.com/ko-kr/guide/preview/prvw1509/mac" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">Apple 맥 미리보기</a> · <a href="https://support.apple.com/ko-kr/guide/iphone/iph61c20afe1/ios" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">Apple 아이폰 미리보기</a> · <a href="https://support.microsoft.com/ko-kr/office/pdf%EB%A1%9C-%EC%A0%80%EC%9E%A5-%EB%98%90%EB%8A%94-%EB%B3%80%ED%99%98-d85416c5-7d77-4fd6-a216-6f4bf7c7c110" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">Microsoft PDF 저장</a> · <a href="https://support.google.com/mail/answer/6584?hl=ko" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">Gmail 첨부 제한</a> · <a href="https://www.ilovepdf.com/ko/pricing" target="_blank" rel="noopener" style="color:#1a56db;text-decoration:underline">iLovePDF 무료 범위</a></p>
+<!-- 전환:start --><div style="margin:28px 0;padding:18px;border:2px solid #1a73e8;border-radius:14px;background:#f3f8ff;color:#202124"><p style="margin:0 0 6px;font-weight:700;font-size:17px;color:#202124">PDF를 워드나 사진으로 바꿔야 한다면</p><p style="margin:0 0 12px;line-height:1.7;color:#202124">크기는 맞췄는데 내용까지 고쳐야 할 때가 있죠. 워드·사진으로 바꾸는 순서를 따로 적어 두었습니다.</p><center><a class="myButton1" href="http://crowdniwant.com/entry/PDF-%ED%8C%8C%EC%9D%BC-%EB%B3%80%ED%99%98-%EB%B0%A9%EB%B2%95-3%EA%B0%80%EC%A7%80-%EA%B0%84%EB%8B%A8%ED%95%98%EA%B3%A0-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%EC%9B%90%ED%95%98%EB%8A%94-%ED%98%95%EC%8B%9D%EC%9C%BC%EB%A1%9C-%EB%B0%94%EA%BE%B8%EC%84%B8%EC%9A%94">PDF 파일 형식 바꾸기</a></center></div><!-- 전환:end -->
+<!-- cluster-links:start --><div style="margin:24px 0;padding:16px 18px;border:1px solid #dadce0;border-radius:12px;background:#f8f9fa;color:#202124"><p style="margin:0 0 8px;font-weight:700;color:#202124">컴퓨터로 서류 만들 때 같이 보는 글</p><ul style="margin:0;padding-left:20px"><li style="margin:6px 0;color:#202124"><a style="color:#1a56db;text-decoration:underline" href="/entry/%EC%97%91%EC%85%80-%EC%A4%91%EB%B3%B5%EA%B0%92-%EC%A0%9C%EA%B1%B0-%EB%B0%A9%EB%B2%95-%ED%95%9C-%EC%A4%84%EB%A7%8C-%EB%82%A8%EA%B8%B0%EA%B3%A0-%EC%A7%80%EC%9A%B0%EA%B8%B0">엑셀 중복값 제거, 한 줄만 남기고 지우기</a></li><li style="margin:6px 0;color:#202124"><a style="color:#1a56db;text-decoration:underline" href="/entry/%EC%9C%88%EB%8F%84%EC%9A%B0-11-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95-%E2%80%93-%EC%B2%98%EC%9D%8C%EB%B6%80%ED%84%B0-%EB%81%9D%EA%B9%8C%EC%A7%80-%ED%95%9C%EB%88%88%EC%97%90-%EC%A0%95%EB%A6%AC">윈도우 11 설치, 처음부터 끝까지</a></li></ul></div><!-- cluster-links:end -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "PDF 용량을 줄이면 글자가 흐려지나요?", "acceptedAnswer": {"@type": "Answer", "text": "스캔한 서류는 사진이라 조금 흐려질 수 있습니다. 워드나 엑셀에서 바로 만든 글자는 사진이 아니라서 해상도를 낮춰도 그대로 또렷해요. 줄인 뒤 도장과 작은 숫자만 크게 키워서 확인하세요."}}, {"@type": "Question", "name": "메일에는 몇 MB까지 붙일 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "개인 지메일은 첨부파일을 모두 합쳐 25MB까지입니다. 넘으면 구글 드라이브 링크로 바뀌어 들어가요. 회사 메일이나 접수 사이트는 제한이 저마다 다르니 첨부 칸 옆 안내를 먼저 보세요."}}, {"@type": "Question", "name": "안드로이드폰에서도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "됩니다. 크롬 같은 인터넷 앱으로 PDF24나 iLovePDF에 들어가면 컴퓨터와 같은 순서로 줄일 수 있어요. 앱을 따로 깔지 않아도 됩니다."}}]}</script>
+<!-- track:start --><script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script><!-- track:end -->
