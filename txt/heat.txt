@@ -1,0 +1,68 @@
+<p data-ke-size="size16"><b>난방비 지원</b> 가운데 1월에도 신청을 받는 것은 도시가스 요금 할인입니다. 기초생활수급자와 차상위계층은 12월부터 3월까지 한 달에 최대 148,000원, 중증장애인과 국가유공자는 72,000원, 자녀가 셋 이상인 집은 18,000원까지 깎아 줍니다.</p>
+<p data-ke-size="size16">신청하기 전 달의 요금은 돌려주지 않습니다. 에너지바우처를 놓친 집도 이 할인은 따로 신청할 수 있으니 아래에서 우리 집 줄을 찾아보세요. 금액은 2027년 1월 2일 한국가스공사와 정부 안내에서 확인했습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-thumb.jpg" alt="난방비 지원 2027 대상과 신청 방법" style="max-width:100%;height:auto" loading="lazy"/></p>
+<h2 data-ke-size="size26">난방비 지원 대상, 난방 종류부터 보세요</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-01-plan.jpg" alt="2026~2027년 겨울철 취약계층 난방비 생계비 지원 정책브리핑 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">겨울 난방비는 한 곳에서 주지 않습니다. 집에서 무엇을 때느냐에 따라 찾아갈 곳이 다릅니다.</p>
+<p data-ke-size="size16"><b>도시가스 보일러</b>: 가스요금 할인, 지금 신청 가능<br><b>지역난방 아파트</b>: 한국지역난방공사 지원금<br><b>등유·LPG</b>: 에너지바우처를 받는 집에 추가 지원<br><b>갑자기 소득이 끊긴 집</b>: 긴급복지 연료비</p>
+<p data-ke-size="size16">차상위 난방비 지원을 찾는다면 에너지바우처는 건너뛰어도 됩니다. 바우처는 기초생활수급자만 받기 때문입니다. 대신 가스요금 할인과 지역난방 지원금에는 차상위계층이 들어갑니다.</p>
+<h2 data-ke-size="size26">도시가스 요금 할인은 한 달에 얼마까지</h2>
+<table style="width:100%;border-collapse:collapse;color:#202124" data-ke-align="alignLeft"><tbody><tr><th style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">대상</th><th style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">월 한도</th><th style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">에너지바우처를<br>받는 집</th></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">생계·주거·교육급여 수급자, 의료급여 수급자, 차상위</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">148,000원</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">86,000원</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">중증장애인, 국가·독립유공자</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">72,000원</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">구분 없음</td></tr><tr><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">자녀 3명 이상, 차상위 확인서 발급대상</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">18,000원</td><td style="border:1px solid #dadce0;padding:10px;color:#202124;text-align:center">구분 없음</td></tr></tbody></table>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-03-amount.jpg" alt="도시가스요금 경감 지원금액 표 동절기 12~3월 148,000원" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">한국가스공사 표에서 맨 왼쪽 "계" 칸이 한 달 한도입니다. 에너지바우처를 받지 않는 수급자가 12월부터 3월까지 넉 달을 꽉 채우면 592,000원입니다. 1월에 신청해 1월 요금부터 깎인다면 석 달, 최대 444,000원입니다.</p>
+<p data-ke-size="size16">한도만큼 현금을 주는 것은 아닙니다. 기본요금을 뺀 사용요금에서 깎습니다. 이번 달 사용요금이 9만원이면 9만원까지만 줄어듭니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-02-who.jpg" alt="도시가스 요금 할인 지원대상 장애인 국가유공자 기초생활수급자 차상위 다자녀" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">장애인은 장애 정도가 심한 경우만 들어갑니다. 다자녀는 등본에 자녀나 손자녀가 3명 이상이어야 합니다. 차상위는 표에 두 줄로 나뉘어 148,000원과 18,000원으로 차이가 큽니다. 내가 어느 쪽인지는 신청할 때 주민센터에 꼭 물어보세요.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">난방비 지원 신청은 주민센터 한 번이면 됩니다</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-05-apply.jpg" alt="도시가스요금 경감 신청 방법과 준비서류 한국가스공사 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">주소지 행정복지센터나 도시가스사에 신청합니다. 인터넷으로 하려면 복지로나 정부24를 씁니다. 신분증과 가스요금 고지서를 챙겨 가면 고객번호를 바로 적을 수 있습니다. 신청서와 개인정보 동의서는 창구에서 씁니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-07-company.jpg" alt="지역별 도시가스회사 대표전화 안내 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">고지서를 못 찾겠다면 가스공사 누리집의 지역별 도시가스회사 표에서 전화번호를 찾으세요. 서울 은평·마포·강서는 서울도시가스 1588-5788, 강남·송파는 코원에너지서비스 1599-3366입니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-06-proxy.jpg" alt="도시가스요금 경감 대신신청 제도 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">직접 신청하기 어려운 분은 가스공사가 먼저 전화해 대신 신청해 주기도 합니다. 대신신청 전담 번호는 053-250-3900입니다. 계좌 비밀번호나 돈을 보내라고 하면 끊으세요.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-04-note.jpg" alt="도시가스 요금 할인 이사 자격변동 소급적용 불가 안내사항" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">이사하면 새 주소의 도시가스사에 다시 알려야 합니다. 늦게 알린 기간은 거슬러 올라가 깎아 주지 않습니다. 작년에 할인받던 집도 1월 고지서에 할인 줄이 있는지 한 번 보세요.</p>
+<p data-ke-size="size16">신청하러 간 김에 전기요금 할인도 같이 물어보세요. 중증장애인은 전기요금을 한 달 16,000원까지 깎아 줍니다. 전화로는 한국전력 123입니다. 전기장판이나 온풍기로 겨울을 나는 집이라면 이쪽도 챙길 만합니다.</p>
+<h2 data-ke-size="size26">지역난방 아파트는 월 최대 73,000원</h2>
+<p data-ke-size="size16">한국지역난방공사에서 난방을 받는 집이라면 수급자와 차상위계층은 12월부터 3월까지 한 달 최대 73,000원을 받습니다. 넉 달이면 292,000원입니다. 공사가 지난 12월 22일 밝힌 내용입니다.</p>
+<p data-ke-size="size16">관리비에서 바로 빠지지 않고 4월부터 차례로 들어옵니다. 영구임대주택은 자동으로 깎이고, 전에 신청한 집은 그때 정보로 처리됩니다. 처음이라면 관리사무소에 난방 회사가 어디인지 먼저 물어보세요. 한국지역난방공사라면 1688-2488에서 신청을 물어보면 됩니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">등유 난방비 지원과 에너지바우처</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-08-voucher.jpg" alt="올겨울 찾아가는 에너지바우처 따뜻한 겨울나기 지원 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">2026년도 에너지바우처 신청은 12월 31일에 끝났습니다. 다만 이사나 가족 수 변화로 끊긴 집은 3월까지 상담원이 전화로 다시 신청할지 묻습니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-09-oil.jpg" alt="등유 LPG 사용 가구 14만 7000원 추가 지원 정책브리핑" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">바우처를 받으면서 등유나 LPG로 난방하는 집에는 147,000원을 더 줍니다. 12월 9일부터 쓰던 국민행복카드에 넣어 주고 있습니다. 카드 잔액은 1600-3190에서 확인합니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-10-target.jpg" alt="에너지바우처 신청대상 소득기준과 세대원 특성기준" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">수급자라도 노인, 장애인, 어린아이 등이 함께 살지 않으면 바우처를 못 받습니다. 그런 집이 바로 가스요금 할인에서 148,000원 줄에 해당합니다. 금액과 사용 방법은 <a href="https://info.crowdniwant.com/entry/%EC%97%90%EB%84%88%EC%A7%80%EB%B0%94%EC%9A%B0%EC%B2%98-%EC%8B%A0%EC%B2%AD-%EA%B8%B0%EA%B0%84-%EB%81%9D%EB%82%AC%EC%9D%84-%EB%95%8C-%EB%82%9C%EB%B0%A9%EB%B9%84-%EC%A4%84%EC%9D%B4%EB%8A%94-%EB%B0%A9%EB%B2%95">에너지바우처 신청 기간이 끝났을 때</a>에 적어 두었습니다.</p>
+<p data-ke-size="size16">&nbsp;</p>
+<div>
+<script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5492979878133476"></script>
+<ins class="adsbygoogle" style="display: block;" data-ad-client="ca-pub-5492979878133476" data-ad-slot="2251436192" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>     (adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+<p data-ke-size="size16">&nbsp;</p>
+<h2 data-ke-size="size26">수급자가 아니어도 급할 때는 긴급복지</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-12-emergency.jpg" alt="긴급복지 연료비 150,000원 지원기준 표" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">실직이나 큰 병으로 생활이 어려워졌다면 129나 주민센터에 긴급복지를 물어보세요. 생계비 같은 주된 지원을 받는 집에 난방 연료비로 한 달 15만원을 더 줍니다. 10월부터 3월까지만 있고, 한 달 지원한 뒤 형편을 보고 늘립니다. 소득과 재산도 봅니다.</p>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-11-overlap.jpg" alt="에너지바우처 긴급복지 연료비 연탄쿠폰 중복 지원 불가 안내" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">연료비와 겨울 에너지바우처는 함께 받을 수 없습니다. 여름에 바우처를 쓴 집이 연료비를 신청하려면 주민센터에서 바우처부터 중지해야 합니다. 어느 쪽이 더 큰지 먼저 따져 보세요.</p>
+<h2 data-ke-size="size26">서울시 난방비 10만원은 아직 추진 중</h2>
+<p data-ke-size="size16" style="text-align:center"><img src="https://cdn.jsdelivr.net/gh/Kee-Seok/blog-images@9b35879b7ea49dec7e88fbb5b36574181b0e0493/img/2027-01-02/heat-13-seoul.jpg" alt="서울시 취약계층 난방비 393억 지원 2026년 1월 보도자료" style="max-width:100%;height:auto" loading="lazy"/></p>
+<p data-ke-size="size16">서울시는 12월 24일 취약계층에 가구당 10만원을 특별지원하는 방안을 추진한다고 했습니다. 1월 2일 현재 지급 날짜는 찾지 못했습니다. 작년 1월에는 수급자와 차상위 39만 3천 가구에 신청 없이 계좌로 넣어 줬습니다. 다른 지역은 시·군·구청 누리집에서 "난방비"를 찾아보세요.</p>
+<p data-ke-size="size16">신청하는 곳: <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">복지로</a><br>한도와 준비서류: <a href="https://www.kogas.or.kr/site/koGas/1020408030000" target="_blank" rel="noopener">한국가스공사 도시가스 요금경감</a></p>
+<p data-ke-size="size16">2027년 1월 2일 확인. 지역난방은 한국지역난방공사 발표를 전한 12월 22일 보도, 서울시는 12월 24일 보도를 봤습니다.</p>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "난방비 지원은 1월에도 신청할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "도시가스 요금 할인은 1월에도 신청할 수 있습니다. 주소지 행정복지센터, 도시가스사, 복지로, 정부24에서 받습니다. 신청 전 기간은 소급되지 않습니다."}}, {"@type": "Question", "name": "기초생활수급자 도시가스 할인은 얼마인가요?", "acceptedAnswer": {"@type": "Answer", "text": "에너지바우처를 받지 않으면 12월부터 3월까지 월 최대 148,000원, 받으면 월 최대 86,000원입니다."}}, {"@type": "Question", "name": "등유를 쓰는 집도 난방비 지원을 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "에너지바우처를 받으면서 등유나 LPG로 난방하는 가구에 147,000원을 추가로 지원합니다."}}]}</script>
+<!-- track:start --><script>(function(){if(window.__ctaT)return;window.__ctaT=1;if(typeof gtag==='function')gtag('config','G-DHW09SPKFC');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a||typeof gtag!=='function')return;if(!a.closest('.post-body,.entry-content,.tt_article_useless_p_margin,.article-view,article'))return;var h=a.href,s=a.getAttribute('style')||'',k='outbound';if(h.split('#')[0]===location.href.split('#')[0])return;if(a.classList.contains('myButton1')||/max-width:\s*420px/.test(s))k='button';else if(/crowdniwant\.com/.test(h))k=/계산기|자가진단|체크리스트/.test(a.innerText)?'calc':'internal';gtag('event','cta_click',{link_kind:k,link_text:(a.innerText||'').trim().slice(0,60),link_url:h});},true);})();</script><!-- track:end -->
